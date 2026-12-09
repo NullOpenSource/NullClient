@@ -1,0 +1,53 @@
+{
+  "sourceRevision": "e4ac4a7252881e787eef395815afaa13486fe3d1",
+  "fileCount": 1938,
+  "standaloneDefault": true,
+  "submodules": {
+    "ddnet-libs": "fd9b1f1d588cd2159c9e84ad1b11ee0ce4b8bc50"
+  },
+  "excluded": [
+    "Git history",
+    "NullWeb",
+    "commercial auth/anti-tamper/ads",
+    "operational notes",
+    "local builds",
+    "credentials",
+    "CI workflows"
+  ],
+  "excludedPrefixes": [
+    "third_party/advobfuscator/"
+  ],
+  "excludedFiles": [
+    "scripts/null_gen_salt.py",
+    "scripts/null_release_hygiene.py",
+    "scripts/null_rotate_decoys.py",
+    "scripts/null_stamp.py",
+    "scripts/package_null_release.py",
+    "scripts/prepare_null_source.py",
+    "scripts/test_null_aim.ps1",
+    "scripts/tests/null_godmode_checks.cpp",
+    "scripts/tests/session_envelope_fixture.h",
+    "scripts/tests/test_null_integrity_runtime.py",
+    "scripts/tests/test_null_output_authorization_layout.py",
+    "scripts/tests/test_null_release_hygiene.py",
+    "scripts/tests/test_null_stamp.py",
+    "scripts/tests/test_prepare_null_source.py",
+    "src/game/client/components/menus_login.cpp",
+    "src/game/client/null/GOAL.md",
+    "src/game/client/null/PLAN.md",
+    "src/game/client/null/ads.cpp",
+    "src/game/client/null/ads.h",
+    "src/game/client/null/authobf.cpp",
+    "src/game/client/null/authobf.h",
+    "src/game/client/null/crypt.cpp",
+    "src/game/client/null/crypt.h",
+    "src/game/client/null/guard.cpp",
+    "src/game/client/null/guard.h",
+    "src/game/client/null/integ.cpp",
+    "src/game/client/null/integ.h",
+    "src/game/client/null/login_diagnostic.h",
+    "src/game/client/null/obfstr.h",
+    "src/game/client/null/seed.h",
+    "src/game/client/null/vmp.h"
+  ]
+}

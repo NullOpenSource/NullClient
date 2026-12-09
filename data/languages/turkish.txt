@@ -1,0 +1,5372 @@
+%ds left
+== %ds kaldı
+
+%i minute left
+== %i dakika kaldı
+
+%i minutes left
+== %i dakika kaldı
+
+%i second left
+== %i saniye kaldı
+
+%i seconds left
+== %i saniye kaldı
+
+%s wins!
+== %s kazandı!
+
+Abort
+== İptal
+
+
+Address
+== Adres
+
+All
+== Hepsi
+
+Are you sure that you want to quit?
+== Çıkmak istediğinize emin misiniz?
+
+Automatically record demos
+== Demoları otomatik olarak kaydet
+
+Automatically take game over screenshot
+== Oyun bittiğinde otomatik olarak ekran görüntüsü al
+
+Blue team
+== Mavi takım
+
+Blue team wins!
+== Mavi takım kazandı!
+
+Body
+== Gövde
+
+Call vote
+== Oylama
+
+Change settings
+== Ayarları değiştir
+
+Chat
+== Sohbet
+
+Clan
+== Klan
+
+Client
+== İstemci
+
+Connecting to
+== Bağlanılıyor
+
+Connection Problems…
+== Bağlantı Hataları…
+
+Console
+== Konsol
+
+Controls
+== Kontroller
+
+Count players only
+== Sadece oyuncuları say
+
+Current
+== Şimdiki
+
+Custom colors
+== Özel renkler
+
+
+Delete demo
+== Demoyu sil
+
+Demofile: %s
+== Demo dosyası: %s
+
+Demos
+== Demolar
+
+Disconnect
+== Bağlantıyı kes
+
+Disconnected
+== Bağlantı kesildi
+
+Downloading map
+== Harita yükleniyor
+
+Draw!
+== Berabere!
+
+Dynamic Camera
+== Dinamik Kamera
+
+Emoticon
+== İfade
+
+Error
+== Hata
+
+Error loading demo
+== Demo yüklenirken hata oluştu
+
+Favorite
+== Favori
+
+Favorites
+== Favoriler
+
+Feet
+== Ayak
+
+Fire
+== Ateş
+
+
+Force vote
+== Oylamayı zorla
+
+Free-View
+== Serbest Bakış
+
+Fullscreen
+== Tam ekran
+
+Game
+== Oyun
+
+Game info
+== Oyun bilgisi
+
+Game over
+== Oyun bitti
+
+Game type
+== Oyun türü
+
+Game types:
+== Oyun türleri:
+
+General
+== Genel
+
+Graphics
+== Grafik
+
+
+
+Has people playing
+== Oyuncu bulunduran
+
+High Detail
+== Yüksek Detay
+
+
+Invalid Demo
+== Geçersiz Demo
+
+Join blue
+== Maviye katıl
+
+Join red
+== Kırmızıya katıl
+
+Jump
+== Zıpla
+
+Kick player
+== Oyuncuyu At
+
+Language
+== Dil
+
+MOTD
+== Sunucu mesajı
+
+Map
+== Harita
+
+Move left
+== Sola git
+
+Move player to spectators
+== Seyircilere katıl
+
+Move right
+== Sağa git
+
+Movement
+== Hareket
+
+Mute when not active
+== Aktif değilken sessizleştir
+
+Name
+== İsim
+
+Next weapon
+== Sonraki silah
+
+Nickname
+== Takma ad
+
+No
+== Hayır
+
+No password
+== Şifre yok
+
+No servers found
+== Sunucu bulunamadı
+
+No servers match your filter criteria
+== Filtre kriterlerinize uygun sunucu bulunamadı
+
+Ok
+== Tamam
+
+Parent Folder
+== Üst dizin
+
+Password
+== Şifre
+
+Password incorrect
+== Hatalı şifre
+
+Ping
+== Ping
+
+
+Play background music
+== Arka plan müziğini oynat
+
+Player
+== Oyuncu
+
+
+Please balance teams!
+== Takımları dengeleyin!
+
+Prev. weapon
+== Önceki silah
+
+Quit
+== Çıkış
+
+Reason:
+== Neden:
+
+Red team
+== Kırmızı takım
+
+Red team wins!
+== Kırmızı takım kazandı!
+
+Remote console
+== Uzak konsol
+
+Remove
+== Çıkar
+
+Remove friend
+== Arkadaşı çıkar
+
+Rename demo
+== Demonun adını değiştir
+
+Reset filter
+== Filtreleri sıfırla
+
+Score
+== Skor
+
+Score limit
+== Skor limiti
+
+Scoreboard
+== Skor tablosu
+
+Screenshot
+== Ekran görüntüsü
+
+Server address:
+== Sunucu adresi:
+
+Server info
+== Sunucu bilgisi
+
+Server not full
+== Sunucu dolu değil
+
+
+Show chat
+== Sohbeti göster
+
+Show friends only
+== Sadece arkadaşları göster
+
+Show ingame HUD
+== Oyun içi arayüzünü göster
+
+Show name plates
+== Oyuncu isimlerini göster
+
+Sound
+== Ses
+
+Sound error
+== Ses hatası
+
+Spectate
+== İzle
+
+Spectate next
+== Sıradakini izle
+
+Spectate previous
+== Öncekini izle
+
+Spectator mode
+== İzleyici modu
+
+Spectators
+== İzleyiciler
+
+Stop record
+== Kaydı durdur
+
+Strict gametype filter
+== Sıkı oyun türü filtresi
+
+Sudden Death
+== Ani ölüm
+
+Switch weapon on pickup
+== Silah alındığıda yeni silahı kullan
+
+Team
+== Takım
+
+Team chat
+== Takım sohbeti
+
+The audio device couldn't be initialised.
+== Ses aygıtı başlatılamadı.
+
+The server is running a non-standard tuning on a pure game type.
+== Bu sunucu standart olmayan bir ayarı saf bir oyun türünde kullanıyor.
+
+Time limit: %d min
+== Süre limiti: %d dakika
+
+Try again
+== Tekrar dene
+
+Type
+== Tür
+
+Unable to rename the demo
+== Demonun ismi değiştirilemiyor
+
+Use sounds
+== Sesleri kullan
+
+Use team colors for name plates
+== İsim etiketlerinde takım renklerini kullan
+
+V-Sync
+== V-Sync
+
+Version
+== Sürüm
+
+Vote command:
+== Komut:
+
+Vote description:
+== Açıklama:
+
+Vote no
+== Olumsuz
+
+Vote yes
+== Olumlu
+
+Voting
+== Oylama
+
+Warmup
+== Isınma
+
+Weapon
+== Silah
+
+Yes
+== Evet
+
+You must restart the game for all settings to take effect.
+== Bütün ayarların aktif olması için oyunu yeniden başlatmalısınız.
+
+New name:
+== Yeni isim:
+
+Sat.
+== Doygunluk
+
+Miscellaneous
+== Çeşitli
+
+Internet
+== İnternet
+
+Max demos
+== Maksimum Demo Sayısı
+
+News
+== Haberler
+
+Join game
+== Oyuna katıl
+
+FSAA samples
+== FSAA örnekleri
+
+Sound volume
+== Ses seviyesi
+
+Max Screenshots
+== Maksimum Ekran Görüntüsü Sayısı
+
+
+Hue
+== Renk
+
+Record demo
+== Demo kaydet
+
+Your skin
+== Sizin görünüşünüz
+
+Reset to defaults
+== Varsayılanlara getir
+
+Lht.
+== Parlaklık
+
+UI Color
+== Menü rengi
+
+Alpha
+== Şeffaflık
+
+LAN
+== LAN
+
+Name plates size
+== Boyut
+
+Successfully saved the replay!
+== Başarıyla kaydedildi!
+
+Replay feature is disabled!
+== Yeniden oynatma özelliği devre dışı!
+
+Game paused
+== Oyun durduruldu
+
+Server best:
+== Sunucu en iyi:
+
+Personal best:
+== Bireysel en iyi:
+
+Learn
+== Öğren
+
+Browser
+== Sunucular
+
+Ghost
+== Hayalet
+
+Loading DDNet Client
+== DDNet İstemcisi Yükleniyor
+
+Reconnect in %d sec
+== %d saniye içinde yeniden bağlanılacak
+
+Render demo
+== Demo'yu işle
+
+Replace video
+== Video üzerine yaz
+
+File already exists, do you want to overwrite it?
+== Dosya halihazırda mevcut, üzerine yazılsın mı?
+
+Are you sure that you want to disconnect?
+== Ayrılmak istediğinizden emin misiniz?
+
+Disconnect Dummy
+== Dummy Ayrıl
+
+Are you sure that you want to disconnect your dummy?
+== Dummy'nin bağlantısını koparmak istediğinizden emin misiniz?
+
+Welcome to DDNet
+== DDNet'e hoş geldiniz
+
+DDraceNetwork is a cooperative online game where the goal is for you and your group of tees to reach the finish line of the map. As a newcomer you should start on Novice servers, which host the easiest maps. Consider the ping to choose a server close to you.
+== DDRaceNetwork bitiş çizgisine en kısa sürede ulaşmayı amaçlayan oyunculardan oluşan, çevrim içi bir takım oyunudur. Çaylak olarak ilk önce kolay haritalardan yani Novice sunuculardan oynamaya başlamanı öneririz. Size uygun sunucuyu seçerken pinginizi dikkate alın.
+
+Use k key to kill (restart), q to pause and watch other players. See settings for other key binds.
+== Ölmek (yeniden başlamak) için "k" tuşu, oyunu durdurup diğer oyuncuları izlemek için "q" tuşunu kullanabilirsin. Diğer kontrollere ayarlardan bakabilirsin.
+
+It's recommended that you check the settings to adjust them to your liking before joining a server.
+== Sunuculara bağlanmadan önce ayarları kontrol edip kendine göre düzenlemeni öneriyoruz.
+
+Please enter your nickname below.
+== Lütfen takma adınızı girin.
+
+Video name:
+== Video ismi:
+
+Show DDNet map finishes in server browser
+== Tamamlanan DDNet haritalarını sunucu listesinde göster
+
+transmits your player name to info.ddnet.org
+== oyuncu adını info.ddnet.org ile paylaşır
+
+Search
+== Ara
+
+Exclude
+== Hariç
+
+Player country:
+== Oyuncu ülkesi:
+
+Filter connecting players
+== Bağlanan oyuncuları sayma
+
+Indicate map finish
+== Tamamlanmış haritaları göster
+
+Unfinished map
+== Tamamlanmamış harita
+
+Countries
+== Ülkeler
+
+Types
+== Türler
+
+DDNet %s is out!
+== DDNet %s yayınlandı!
+
+Downloading %s:
+== İndiriliyor %s:
+
+Update failed! Check log…
+== Güncelleme başarısız oldu! Günlük dosyasını kontrol edin…
+
+DDNet Client updated!
+== DDNet İstemcisi güncellendi!
+
+Update now
+== Güncelle
+
+Restart
+== Yeniden başlat
+
+Remove chat
+== Sohbeti kaldır
+
+%.2f MiB
+== %.2f MiB
+
+%.2f KiB
+== %.2f KiB
+
+Demo
+== Demo
+
+
+Length
+== Uzunluk
+
+Date
+== Tarih
+
+Fetch Info
+== Bilgileri göster
+
+Connecting dummy
+== Dummy bağlanıyor
+
+Connect Dummy
+== Dummy Katıl
+
+Deactivate
+== Devre dışı bırak
+
+Activate
+== Etkinleştir
+
+
+Switch weapon when out of ammo
+== Mermi kalmadığında silahı değiştir
+
+Show only chat messages from friends
+== Sadece arkadaşlardan gelen mesajları göster
+
+Show clan above name plates
+== Oyuncu isimlerinin üstünde klanı göster
+
+Clan plates size
+== Klan etiket boyutu
+
+Refresh Rate
+== Yenileme Hızı
+
+Automatically take statboard screenshot
+== Otomatik olarak skor tablosunun ekran görüntüsü al
+
+Automatically create statboard csv
+== Otomatik olarak skor tablosunu csv olarak oluştur
+
+Max CSVs
+== Maksimum CSV sayısı
+
+Vanilla skins only
+== Sadece orijinal skinler
+
+Fat skins (DDFat)
+== Şişko skinler (DDFat)
+
+Skin prefix
+== Skin sıfatı
+
+Hook collisions
+== Kanca çizgisi
+
+Pause
+== Durdur
+
+Kill
+== Öl
+
+Zoom in
+== Yakınlaştır
+
+Zoom out
+== Uzaklaştır
+
+Default zoom
+== Varsayılan yakınlaştırma
+
+Show others
+== Diğerlerini göster
+
+Show all
+== Herkesi göster
+
+Toggle dyncam
+== Dinamik kamera
+
+Toggle dummy
+== Dummy kullan
+
+Toggle ghost
+== Hayaleti göster
+
+Dummy copy
+== Dummy kopyala
+
+Hammerfly dummy
+== Çekiç uçuşu dummy
+
+Converse
+== Konuşma
+
+Statboard
+== Skor Tablosu
+
+Lock team
+== Takımı kilitle
+
+Show entities
+== Yapıları göster
+
+Show HUD
+== Arayüzü göster
+
+may cause delay
+== gecikmelere sebep olabilir
+
+Screen
+== Ekran
+
+Enable game sounds
+== Oyun sesini etkinleştir
+
+Enable gun sound
+== Silah sesini etkinleştir
+
+Enable long pain sound (used when shooting in freeze)
+== Uzun ağlama sesini etkinleştir (freeze iken ateş edince kullanılır)
+
+Enable server message sound
+== Sunucu mesaj sesini etkinleştir
+
+Enable regular chat sound
+== Genel mesaj sesini etkinleştir
+
+Enable team chat sound
+== Takım mesajı sesini etkinleştir
+
+Enable highlighted chat sound
+== Vurgulanmış mesaj sesini etkinleştir
+
+Map sound volume
+== Harita ses seviyesi
+
+HUD
+== Arayüz
+
+DDNet
+== DDNet
+
+DDNet Client needs to be restarted to complete update!
+== Güncellemenin tamamlanabilmesi için oyunun yeniden başlatılması lazım!
+
+Show score
+== Skoru göster
+
+Show names in chat in team colors
+== Sohbette isimleri takım rengine göre ayır
+
+Show kill messages
+== Ölüm mesajlarını göster
+
+Show votes window after voting
+== Oyladıktan sonra oylama ekranını göstermeye devam et
+
+Messages
+== Mesajlar
+
+System message
+== Sistem mesajı
+
+
+Highlighted message
+== Vurgulanmış mesaj
+
+Team message
+== Takım mesajı
+
+Friend message
+== Arkadaş mesajı
+
+Normal message
+== Normal mesaj
+
+Client message
+== İstemci mesajı
+
+Save the best demo of each race
+== Her yarış için en iyi demoyu kaydet
+
+Default length
+== Varsayılan uzunluk
+
+Enable replays
+== Tekrar oynatmaları etkinleştir
+
+Show ghost
+== Hayaleti göster
+
+Save ghost
+== Hayaleti kaydet
+
+Gameplay
+== Oyun içi
+
+Overlay entities
+== Üst katman yapıları
+
+Size
+== Boyut
+
+Show text entities
+== Yazı yapılarını göster
+
+Show others (own team only)
+== Diğerlerini göster (sadece kendi takımını)
+
+AntiPing
+== AntiPing
+
+AntiPing: predict other players
+== AntiPing: diğer oyuncuları tahmin et
+
+AntiPing: predict weapons
+== AntiPing: silahları tahmin et
+
+AntiPing: predict grenade paths
+== AntiPing: el bombası yolunu tahmin et
+
+Show other players' hook collision lines
+== Diğer oyuncuların kanca çizgisini göster
+
+Show tiles layers from BG map
+== Yapı katmanlarını göster
+
+DDNet %s is available:
+== DDNet %s yayınlandı:
+
+Updating…
+== Güncelleniyor…
+
+No updates available
+== Güncelleme mevcut değil
+
+Check now
+== Kontrol et
+
+New random timeout code
+== Yeni rastgele zaman aşımı kodu
+
+Time
+== Süre
+
+Follow
+== Takip et
+
+Frags
+== Parçalanma
+
+Deaths
+== Ölümler
+
+Suicides
+== İntiharlar
+
+Ratio
+== Oran
+
+Net
+== Net
+
+FPM
+== FPM
+
+Spree
+== Spree
+
+Best
+== En iyi
+
+Grabs
+== Yakalama
+
+1 new mention
+== 1 yeni bildirim
+
+%d new mentions
+== %d yeni bildirim
+
+9+ new mentions
+== 9+ yeni bildirim
+
+Manual
+== Manual
+
+Race
+== Yarış
+
+Auto
+== Otomatik
+
+Replay
+== Yeniden oynatma
+
+https://wiki.ddnet.org/
+== https://wiki.ddnet.org/wiki/Main_Page/tr
+
+[Graphics error]
+Failed during initialization. Try to change gfx_backend to OpenGL or Vulkan in settings_ddnet.cfg in the config directory and try again.
+== Başlatma başarısız oldu. Konfigürasyon klasöründeki settings_ddnet.cfg dosyasında gfx_backend ayarını OpenGL veya Vulkan olarak değiştirmeyi deneyin.
+
+[Graphics error]
+An error during command recording occurred. Try to update your GPU drivers.
+== Komut kaydı sırasında hata oluştu. GPU sürücülerini güncellemeyi deneyin.
+
+[Graphics error]
+A render command failed. Try to update your GPU drivers.
+== Render komutu başarısız oldu. GPU sürücülerini güncellemeyi deneyin.
+
+[Graphics error]
+Submitting the render commands failed. Try to update your GPU drivers.
+== Render komutları gönderilemedi. GPU sürücülerini güncellemeyi deneyin.
+
+[Graphics error]
+Failed to swap framebuffers. Try to update your GPU drivers.
+== Arabellek değiştirilemedi. GPU sürücülerini güncellemeyi deneyin.
+
+[Graphics error]
+Unknown error. Try to change gfx_backend to OpenGL or Vulkan in settings_ddnet.cfg in the config directory and try again.
+== Bilinmeyen hata. Konfigürasyon klasöründeki settings_ddnet.cfg dosyasında gfx_backend ayarını OpenGL veya Vulkan olarak değiştirmeyi deneyin.
+
+[Graphics error]
+Could not initialize the given graphics backend, reverting to the default backend now.
+== Verilen grafik işleyicisi başlatılamadı, varsayılan ayarlara dönülüyor.
+
+[Graphics error]
+Could not initialize the given graphics backend, this is probably because you didn't install the driver of the integrated graphics card.
+== Verilen grafik işleyicisi başlatılamadı, muhtemelen dahili ekran kartının sürücülerini yüklemediğinizden kaynaklanıyor.
+
+Could not save downloaded map. Try manually deleting this file: %s
+== İndirilen map kaydedilemedi. Bu dosyayı manuel olarak silmeyi deneyin: %s
+
+The width of texture %s is not divisible by %d, or the height is not divisible by %d, which might cause visual bugs.
+== %s dokusunun genişliği %d'ye veya yüksekliği %d'ye bölünmüyor, bu görsel hatalara neden olabilir.
+
+The format of texture %s is not RGBA which will cause visual bugs.
+== %s dokusunun formatı RGBA değil, bu görsel hatalara neden olacak.
+
+Preparing demo playback
+== Demo oynatmaya hazırlanıyor
+
+Connected
+== Bağlanıldı
+
+Loading map file from storage
+== Harita dosyası yükleniyor
+
+Why are you slowmo replaying to read this?
+== Neden bunu okumak için ağır çekimde izliyorsunuz?
+
+Initializing components
+== Bileşenler başlatılıyor
+
+Initializing assets
+== Kaynaklar yükleniyor
+
+Initializing map logic
+== Harita içeriği yükleniyor
+
+Sending initial client info
+== İstemciye ilk bilgiler gönderiliyor
+
+Warning
+== Uyarı
+
+Quitting. Please wait…
+== Çıkılıyor. Lütfen bekleyin…
+
+Restarting. Please wait…
+== Yeniden başlatılıyor. Lütfen bekleyin…
+
+Debug mode enabled. Press Ctrl+Shift+D to disable debug mode.
+== Hata ayıklama modu etkinleştirildi. Devre dışı bırakmak için Ctrl+Shift+D tuşlarına basın.
+
+Position:
+== Pozisyon:
+
+Speed:
+== Hız:
+
+Angle:
+== Açı:
+
+Multi-View
+== Çoklu İzleme
+
+Team %d
+== Takım %d
+
+Uploading map data to GPU
+== Harita verisi GPU'ya yükleniyor
+
+Trying to determine UDP connectivity…
+== UDP bağlantısı belirlenmeye çalışılıyor…
+
+UDP seems to be filtered.
+== UDP filtrelenmiş görünüyor.
+
+UDP and TCP IP addresses seem to be different. Try disabling VPN, proxy or network accelerators.
+== UDP ve TCP IP adresleri farklı görünüyor. Proxy, VPN veya ağ hızlandırıcılarını devre dışı bırakmayı deneyin.
+
+No answer from server yet.
+== Henüz sunucudan cevap alınamadı.
+
+Getting game info
+== Oyun bilgisi alınıyor
+
+Requesting to join the game
+== Oyuna girmeye çalışıyor
+
+Rename folder
+== Klasör ismini değiştir
+
+Existing Player
+== Var olan oyuncu
+
+Your nickname '%s' is already used (%d points). Do you still want to use it?
+== Takma adınız '%s' başkası tarafından kullanılıyor (%d puan). Yine de kullanmak istiyor musunuz?
+
+Checking for existing player with your name
+== Adınıza sahip diğer oyuncular aranıyor
+
+A demo with this name already exists
+== Bu ada sahip bir demo zaten var
+
+A folder with this name already exists
+== Bu ada sahip bir klasör zaten var
+
+Unable to rename the folder
+== Klasör yeniden adlandırılamıyor
+
+File '%s' already exists, do you want to overwrite it?
+== '%s' dosyası zaten var, üzerine yazmak istiyor musunuz?
+
+(paused)
+== (duraklatıldı)
+
+Speed
+== Hız
+
+Join Tutorial Server
+== Öğretici sunucuya gir
+
+Skip Tutorial
+== Öğreticiyi atla
+
+Theme
+== Tema
+
+Loading menu images
+== Menü resimleri yükleniyor
+
+AFR
+== AFR
+
+ASI
+== ASI
+
+AUS
+== AUS
+
+EUR
+== EUR
+
+NA
+== NA
+
+SA
+== SA
+
+CHN
+== CHN
+
+Getting server list from master server
+== Ana sunucudan sunucu listesi alınıyor
+
+%d of %d servers
+== %2$d sunucunun %1$d tanesi
+
+%d of %d server
+== %2$d sunucunun %1$d tanesi
+
+%d players
+== %d oyuncu
+
+%d player
+== %d oyuncu
+
+Are you sure that you want to disconnect and switch to a different server?
+== Bağlantınızı kesip başka bir sunucuya girmek istediğinizden emin misiniz?
+
+Copy info
+== Bilgiyi kopyala
+
+Leak IP
+== IP'yi sızdır
+
+No server selected
+== Sunucu seçilmedi
+
+Online clanmates (%d)
+== Çevrim içi klan arkadaşları (%d)
+
+[friends (server browser)]
+Offline (%d)
+== Çevrim dışı (%d)
+
+Click to select server. Double click to join your friend.
+== Sunucu seçmek için tıklayın. Arkadaşınıza katılmak için çift tıklayın.
+
+Click to remove this player from your friends list.
+== Bu oyuncuyu arkadaş listesinden silmek için tıkla.
+
+Click to remove this clan from your friends list.
+== Bu klanı arkadaş listesinden silmek için tıkla.
+
+Are you sure that you want to remove the player '%s' from your friends list?
+== '%s' oyuncusunu arkadaş listenizden silmek istediğinize emin misiniz?
+
+Are you sure that you want to remove the clan '%s' from your friends list?
+== '%s' klanını arkadaş listenizden silmek istediğinize emin misiniz?
+
+Play the current demo
+== Demoyu oynat
+
+Pause the current demo
+== Demoyu duraklat
+
+Stop the current demo
+== Demoyu durdur
+
+Go back one tick
+== Bir tık geri git
+
+Go forward one tick
+== Bir tık ileri git
+
+Slow down the demo
+== Demoyu yavaşlat
+
+Speed up the demo
+== Demoyu hızlandır
+
+Mark the beginning of a cut (right click to reset)
+== Bir kesitin başlangıcını işaretleyin (sıfırlamak için sağ tıkla)
+
+Mark the end of a cut (right click to reset)
+== Bir kesitin bitişini işaretleyin (sıfırlamak için sağ tıkla)
+
+Export cut as a separate demo
+== Kesiti ayrı bir demo olarak dışarı aktar
+
+Go back one marker
+== Bir işaret geri git
+
+Go forward one marker
+== Bir işaret ileri git
+
+Close the demo player
+== Demo oynatıcısını kapat
+
+Toggle keyboard shortcuts
+== Klavye kısayollarını kullan
+
+Export demo cut
+== Kesiti dışarı aktar
+
+Cut interval
+== Kesit aralığı
+
+Cut length
+== Kesit uzunluğu
+
+Loading demo files
+== Demo dosyaları yükleniyor
+
+All combined
+== Hepsi birlikte
+
+Folder Link
+== Klasör Linki
+
+Demos directory
+== Demo klasörü
+
+Open the directory that contains the demo files
+== Demo dosyalarını içeren klasörü aç
+
+Are you sure that you want to delete the folder '%s'?
+== '%s' klasörünü silmek istediğine emin misin?
+
+Are you sure that you want to delete the demo '%s'?
+== '%s' demosunu silmek istediğine emin misin?
+
+Delete folder
+== Klasörü sil
+
+Unable to delete the demo '%s'
+== '%s' demosu silinemiyor
+
+Unable to delete the folder '%s'. Make sure it's empty first.
+== '%s' klasörü silinemiyor. Önce boş olduğundan emin olun.
+
+Loading ghost files
+== Hayalet dosyaları yükleniyor
+
+Menu opened. Press Esc key again to close menu.
+== Menü açıldı. Menüyü kapatmak için Esc tuşuna tekrar basın.
+
+Smooth Dynamic Camera
+== Yumuşak dinamik kamera
+
+Skip the main menu
+== Ana menüyü atla
+
+Settings file
+== Ayarlar dosyası
+
+Open the settings file
+== Ayarlar dosyasını aç
+
+Config directory
+== Konfigürasyon klasörü
+
+Open the directory that contains the configuration and user files
+== Konfigürasyon ve kullanıcı dosyalarını içeren klasörü aç
+
+Themes directory
+== Tema klasörü
+
+Open the directory to add custom themes
+== Özel temalar eklemek için klasörü aç
+
+Loading skin files
+== Skin dosyaları yükleniyor
+
+Download skins
+== Skinleri indir
+
+Download community skins
+== Topluluk skinlerini indir
+
+Choose default eyes when joining a server
+== Bir sunucuya girerken kullanılacak varsayılan gözleri seçin
+
+Create a random skin
+== Rastgele skin oluştur
+
+Skin Database
+== Skin Veri Tabanı
+
+Skins directory
+== Skin klasörü
+
+Open the directory to add custom skins
+== Özel skinler eklemek için klasörü açın
+
+Chat command
+== Sohbet komutu
+
+Enable controller
+== Kontrolcüyü etkinleştir
+
+Controller
+== Kontrolcü
+
+Ingame controller mode
+== Oyun içi kontrolcü modu
+
+[Ingame controller mode]
+Relative
+== Bağıl
+
+[Ingame controller mode]
+Absolute
+== Mutlak
+
+Ingame controller sens.
+== Oyun içi kontrolcü hassasiyeti.
+
+UI controller sens.
+== Arayüz kontrolcü hassasiyeti.
+
+Controller jitter tolerance
+== Kontrolcü titreşim toleransı
+
+No controller found. Plug in a controller.
+== Kontrolcü bulunamadı. Bir Kontrolcü bağlayın.
+
+Axis
+== Eksen
+
+Status
+== Durum
+
+Aim bind
+== Nişan alma
+
+
+Ingame mouse sens.
+== Oyun içi fare hassasiyeti.
+
+UI mouse sens.
+== Arayüz fare hassasiyeti.
+
+Reset controls
+== Kontrolleri sıfırla
+
+Are you sure that you want to reset the controls to their defaults?
+== Kontrolleri varsayılan değerlerine döndürmek istediğine emin misin?
+
+
+Dummy
+== Dummy
+
+Windowed
+== Pencereli
+
+Windowed borderless
+== Kenarsız pencereli
+
+Windowed fullscreen
+== Pencereli tam ekran
+
+Desktop fullscreen
+== Masaüstü tam ekran
+
+Allows maps to render with more detail
+== Haritaların daha detaylı işlenmesini sağlar
+
+Renderer
+== İşleyici
+
+default
+== varsayılan
+
+custom
+== özel
+
+Graphics card
+== Ekran kartı
+
+auto
+== otomatik
+
+Game sound volume
+== Oyun ses seviyesi
+
+Chat sound volume
+== Sohbet ses seviyesi
+
+Background music volume
+== Arka plan müziği ses seviyesi
+
+Appearance
+== Görünüm
+
+Assets
+== Kaynaklar
+
+Name Plate
+== İsim Etiketi
+
+Hook Collisions
+== Kanca Kesişmeleri
+
+Show health, shields and ammo
+== Can, kalkan ve cephaneyi göster
+
+DDRace HUD
+== DDRace arayüzü
+
+Show DDRace HUD
+== DDRace arayüzünü göster
+
+Show jumps indicator
+== Zıplama göstergesini aç
+
+Show dummy actions
+== Dummy aksiyonlarını göster
+
+Show player position
+== Oyuncu pozisyonunu göster
+
+Show player speed
+== Oyuncu hızını göster
+
+Show player target angle
+== Oyuncu hedef açısını göster
+
+Show freeze bars
+== Freeze barını göster
+
+Opacity of freeze bars inside freeze
+== Freeze içerisindeyken freeze barının opaklığı
+
+Use old chat style
+== Eski sohbet stilini kullan
+
+Preview
+== Ön izleme
+
+Hook collision line
+== Kanca çizgisi
+
+Hook collision line opacity
+== Kanca çizgisi opaklığı
+
+Your movements are not taken into account when calculating the line colors
+== Çizgi renkleri hesaplanırken hareketleriniz dikkate alınmaz
+
+Normal Color
+== Normal rengi
+
+Highlight Color
+== Vurgu rengi
+
+Weapons
+== Silahlar
+
+Rifle Laser Outline Color
+== Tüfeğin Lazer Dış Rengi
+
+Rifle Laser Inner Color
+== Tüfeğin Lazer İç Rengi
+
+Shotgun Laser Outline Color
+== Pompalı Tüfeğin Lazer Dış Rengi
+
+Shotgun Laser Inner Color
+== Pompalı Tüfeğin Lazer İç Rengi
+
+Entities
+== Yapılar
+
+Door Laser Outline Color
+== Kapının Lazer Dış Rengi
+
+Door Laser Inner Color
+== Kapının Lazer İç Rengi
+
+Freeze Laser Outline Color
+== Freeze Lazeri Dış Rengi
+
+Freeze Laser Inner Color
+== Freeze Lazeri İç Rengi
+
+Set all to Rifle
+== Hepsini tüfeğe göre ayarla
+
+When you cross the start line, show a ghost tee replicating the movements of your best time
+== Başlangıç çizgisini geçtiğinizde, en iyi sürenizin hareketlerini tekrarlayan bir hayalet tee göster
+
+
+Adjust the opacity of entities belonging to other teams, such as tees and name plates
+== Teeler ve isim etiketleri gibi diğer takımlara ait varlıkların opaklığını ayarlayın
+
+Quads are used for background decoration
+== Dörtgen yapılar arka plan dekorasyonu için kullanılır
+
+Tries to predict other entities to give a feel of low latency
+== Düşük gecikme hissi vermek için diğer varlıkları tahmin etmeye çalışır
+
+Background
+== Arka plan
+
+Use current map as background
+== Mevcut haritayı arka plan olarak kullan
+
+Run on join
+== Katılınca çalıştır
+
+Chat command (e.g. showall 1)
+== Sohbet komutu (örn. showall 1)
+
+Unregister protocol and file extensions
+== Protokol ve dosya uzantılarının kaydını sil
+
+Emoticons
+== İfadeler
+
+Particles
+== Parçacıklar
+
+Extras
+== Ekstralar
+
+Loading assets
+== Kaynaklar yükleniyor
+
+Assets directory
+== Kaynak klasörü
+
+Open the directory to add custom assets
+== Özel kaynak eklemek için klasörü açın
+
+Discord
+== Discord
+
+https://ddnet.org/discord
+== https://ddnet.org/discord
+
+Tutorial
+== Öğretici
+
+Website
+== Web sitesi
+
+Start TAS editor
+== TAS editörünü başlat
+
+Save before closing?
+== Kapatmadan önce kaydetmek ister misin?
+
+Could not open or save this TAS. Check its name and map.
+== TAS açılamadı veya kaydedilemedi. Adını ve haritasını kontrol et.
+
+New TAS from current position
+== Bulunduğum konumdan yeni TAS oluştur
+
+Continue current TAS
+== Açık TAS'a kaldığım yerden devam et
+
+Continue last autosave
+== Son otomatik kayıttan devam et
+
+Continue a saved TAS
+== Kayıtlı bir TAS seçip devam et
+
+Yes, save
+== Evet, kaydet
+
+Close without saving
+== Kaydetmeden kapat
+
+Save and close
+== Kaydet ve kapat
+
+Automatic recovery
+== Otomatik kurtarma kayıtları
+
+Saved runs
+== Kaydedilen TAS'lar
+
+Search
+== Ara
+
+Refresh
+== Yenile
+
+I was just bored, and this is what came out...
+== Sadece canım sıkılmıştı ve ortaya böyle bir şey çıktı...
+
+Please do not get in the way of people trying to play the game. You know where and against whom to use it.
+== Lütfen oyunu oynamaya çalışan kişilere engel olmayın. Siz nerde ve kimlere karşı kullanacağınızı biliyorsunuz.
+
+Oh, and don't use cracked versions, dammit.
+== Ha birde, crack kullanmayın lan
+
+After a hook, twitch left and right in the air to throw off enemy prediction.
+== Hook sonrasında havada sağa sola hareket ederek rakibin tahminini şaşırtır.
+
+Can't juke while hooked - the Hook counter steers your movement then and has priority. It runs only once you are freed. Never over Avoid Freeze, and only in the air.
+== Hook altındayken Juke çalışmaz; hareketi yöneten Hook counter önceliklidir. Yalnız hook bırakıldıktan sonra havada çalışır. Avoid Freeze kararlarının üzerine yazmaz.
+
+It answers only a real hammer hit - an enemy in reach who just swung - and swings back the same tick. Always on while switched on, and only ever at whoever hit you. Never fires over Avoid Freeze.
+== Yalnız menzil içindeki rakibin gerçek çekiç vuruşuna aynı tick içinde karşılık verir. Açıkken sürekli aktiftir ve sadece size vuran kişiyi hedefler. Avoid Freeze kararlarının üzerine ateş etmez.
+
+It only answers a real hammer hit - a hard knock from an enemy in reach who just swung - so a fall or a tee standing by never sets it off. The shell is aimed dead on them for the hardest possible throw, thrown the set number of ticks after the hit, and never fires over Avoid Freeze.
+== Yalnız menzildeki rakibin gerçek çekiç vuruşundan gelen güçlü darbeye karşılık verir; düşmek veya yanınızda duran biri tetiklemez. Grenade, vuruştan ayarlanan tick kadar sonra rakibe doğrudan nişanlanır. Avoid Freeze kararlarının üzerine ateş etmez.
+
+Only ever lets go when it can grab the same person straight back - in reach, a clear line, nothing between - so the hook is never lost. Does nothing on a wall hook, and never over Avoid Freeze. Works with any hook.
+== Hook'u yalnız aynı kişiyi hemen yeniden yakalayabilecekse bırakır; hedef menzilde ve aradaki hat açık olmalıdır. Duvara tutunurken çalışmaz. Avoid Freeze kararlarının üzerine yazmaz. Her hook ile çalışır.
+
+The offensive twin of Hook counter: while your rope is in someone it steers you onto the enabled side nearest where you hooked from and holds you there. Never over Avoid Freeze.
+== Hook counter'ın saldırı odaklı karşılığıdır: birine tutunduğunuzda sizi hook attığınız konuma en yakın etkin tarafa götürüp orada tutar. Avoid Freeze kararlarının üzerine yazmaz.
+
+Twitches you left and right at random in the air so a bot leading a hook or grenade misjudges where you go. Never over Avoid Freeze, and only in the air.
+== Havada rastgele sağa sola hareket ederek hook veya grenade için önünüzü hesaplayan botların tahminini şaşırtır. Yalnız havada çalışır ve Avoid Freeze kararlarının üzerine yazmaz.
+
+When someone hooks you, hook the wall opposite them so they can't reel you in.
+== Biri size hook attığında sizi çekememesi için karşı taraftaki duvara tutunur.
+
+When they hook you, throws your hook at the nearest wall opposite them and holds it for the chosen ticks, then releases - one anchor per grab. If they let go, so do you. Turn on re-throwing for the old endless brace/release cycle. Does nothing with no wall behind you, and never over Avoid Freeze.
+== Biri size tutunduğunda karşısındaki en yakın duvara hook atıp ayarlanan tick kadar tutar, sonra bırakır. Her tutuşta bir anchor atılır; rakip bırakırsa siz de bırakırsınız. Tekrar atmayı açmak sürekli tutunma/bırakma döngüsünü etkinleştirir. Arkanızda duvar yoksa çalışmaz; Avoid Freeze kararlarının üzerine yazmaz.
+
+While hooking a person, drop and re-grab in tiny flicks to scramble an enemy bot.
+== Birine hook ile tutunurken kısa bırakıp yeniden yakalama hareketleriyle rakip botu şaşırtır.
+
+With a hammer in hand, swing straight back at whoever hammers you.
+== Elinizde çekiç varsa size çekiç vuran kişiye hemen karşılık verir.
+
+Stays out of the range of people holding a rocket.
+== Elinde rocket tutan kişilerin menzilinden uzak durur.
+
+When you hook someone, glue yourself to a chosen side of them.
+== Birine hook attığınızda sizi onun seçilen tarafında tutar.
+
+With a grenade in hand, blast back whoever hammers you.
+== Elinizde grenade varsa size çekiç vuran kişiye patlayıcıyla karşılık verir.
+
+Your Null version: %s
+== Null sürümün: %s
+
+Settings
+== Ayarlar
+
+Stop server
+== Sunucuyu durdur
+
+Run server
+== Sunucuyu başlat
+
+Server executable not found, can't run server
+== Çalıştırılabilir sunucu bulunamadı, sunucu başlatılamıyor
+
+Editor
+== Editör
+
+[Start menu]
+Play
+== Oyna
+
+Loading race demo files
+== Yarış demo dosyaları yükleniyor
+
+Super
+== Süper
+
+Loading sound files
+== Ses dosyaları yükleniyor
+
+Moved ingame
+== Oyun içinde taşındın
+
+Go back the specified duration
+== Belirtilen süre kadar geri git
+
+[Demo player duration]
+%s min.
+== %s dk.
+
+[Demo player duration]
+%s sec.
+== %s sn.
+
+Change the skip duration
+== Atlanacak süreyi değiştir
+
+Go forward the specified duration
+== Belirtilen süre kadar ileri git
+
+Render cut to video
+== Kesiti videoya dönüştür
+
+Error playing demo
+== Demo oynatılırken hata oluştu
+
+Failed saving the replay!
+== Tekrar kaydedilemedi!
+
+Saving settings to '%s' failed
+== Ayarlar '%s' dosyasına kaydedilemedi
+
+Error saving settings
+== Ayarları kaydederken hata oluştu
+
+Searching
+== Aranıyor
+
+Enter Username
+== Kullanıcı adı girin
+
+Enter Password
+== Şifre girin
+
+NOT CONNECTED
+== BAĞLI DEĞİL
+
+Match %d of %d
+== %d/%d eşleşme
+
+No results
+== Sonuç yok
+
+Lines %d - %d (%s)
+== Satır %d - %d (%s)
+
+Locked
+== Sabit
+
+Following
+== Takipte
+
+Loading commands…
+== Komutlar yükleniyor…
+
+Some map images could not be loaded. Check the local console for details.
+== Bazı görseller yüklenemedi. Detaylar için konsolu kontrol edin.
+
+Some map sounds could not be loaded. Check the local console for details.
+== Bazı sesler yüklenemedi. Detaylar için konsolu kontrol edin.
+
+Loading menu themes
+== Temalar yükleniyor
+
+Press a key…
+== Bir tuşa basın…
+
+Main menu
+== Ana menü
+
+Render complete
+== Video işleme tamamlandı
+
+Are you sure that you want to restart?
+== Yeniden başlatmak istediğinizden eminmisiniz?
+
+There's an unsaved map in the editor, you might want to save it.
+== Editörde kaydedilmemiş bir harita var, kaydetmek isteyebilirsiniz.
+
+Continue anyway?
+== Yine de devam et?
+
+Videos directory
+== Video dizini
+
+Video was saved to '%s'
+== Video '%s' yoluna kaydedildi
+
+Communities
+== Topluluklar
+
+Server filter
+== Sunucu filtresi
+
+Friends
+== Arkadaşlar
+
+Please use a different filename
+== Farklı bir dosya adı kullanın
+
+No demo selected
+== Demo seçilmedi
+
+Created
+== Oluşturuldu
+
+Loading…
+== Yükleniyor…
+
+Ghosts directory
+== Hayalet dizini
+
+Activate all
+== Tümünü etkinleştir
+
+Deactivate all
+== Tümünü devre dışı bırak
+
+Info Messages
+== Bilgi Mesajları
+
+Show local time always
+== Yerel saati her zaman göster
+
+Chat font size
+== Yazı tipi büyüklüğü
+
+Chat width
+== Sohbet genişliği
+
+Authed name color in scoreboard
+== Skor tablosunda yetkili isim rengi
+
+Same clan color in scoreboard
+== Skor tablosunda aynı klan rengi
+
+Show finish messages
+== Bitirme mesajlarını göster
+
+Enable ghost
+== Hayaleti etkinleştir
+
+Only save improvements
+== Sadece iyileştirmeleri kaydet
+
+Regular background color
+== Normal arka plan rengi
+
+Entities background color
+== Yapı arka plan rengi
+
+Loading demo file from storage
+== Cihazdaki demo dosyası yükleniyor
+
+No login required
+== Giriş yapılmasına gerek yok
+
+Netversion
+== Netversion
+
+Player info change cooldown
+== Oyuncu bilgisini değiştirmek için bekleme süresi
+
+Always show chat
+== Sohbeti her zaman göster
+
+Show hook strength icon indicator
+== Kancanın güç göstergesini göster
+
+Show hook strength number indicator
+== Kancanın güç numarası göstergesini göster
+
+Show own player's hook collision line
+== Karakterinin kanca çarpışma çizgini göster
+
+Always show own player's hook collision line
+== Karakterinin her zaman kanca çarpışma çizgini göster
+
+Always show other players' hook collision lines
+== Diğerlerinin kanca çarpışma çizgini göster
+
+[Demo details]
+map not included
+== harita dahil edilmemiş
+
+%d/%d KiB (%.1f KiB/s)
+== %d/%d KiB (%.1f KiB/s)
+
+Tee
+== Tee
+
+Show only chat messages from team members
+== Sadece takım üyelerinin mesajlarını göster
+
+[Spectating]
+Following %s
+== İzleniyor %s
+
+Example of usage
+== Kullanım örneği
+
+Round %d/%d
+== Yuvarlak %d/%d
+
+[Spectators]
+%d others…
+== %d diğerleri…
+
+[Team and size]
+%d\n(%d/%d)
+== %d\n(%d/%d)
+
+Team %d (%d/%d)
+== Takım %d (%d/%d)
+
+https://wiki.ddnet.org/wiki/Mapping
+== https://wiki.ddnet.org/wiki/Mapping/tr
+
+Could not resolve connect address '%s'. See local console for details.
+== '%s' bağlantı adresi çözümlenemedi. Detaylar için yerel konsola bakın.
+
+Connect address error
+== Bağlantı adresi hatası
+
+Could not connect dummy
+== Dummy bağlanamadı
+
+Dummy is not allowed on this server
+== Bu sunucuda dummy izin verilmiyor
+
+Please wait…
+== Lütfen bekleyin…
+
+Show client IDs (scoreboard, chat, spectator)
+== İstemci ID'sini göster (skor tablosu, sohbet, izleyici)
+
+Are you sure that you want to delete '%s'?
+== '%s' bunu silmek istediğine emin misin?
+
+Delete skin
+== Skini sil
+
+Basic
+== Basit
+
+Custom
+== Özel
+
+Unable to delete skin
+== Skin silinemiyor
+
+Save skin
+== Skini kaydet
+
+Are you sure you want to save your skin? If a skin with this name already exists, it will be replaced.
+== Skini kaydetmek istiyor musun? Bu isimde başka bir skin varsa, bu skin varolan skin yerine kaydedilecek.
+
+Unable to save the skin
+== Skin kaydedilemiyor
+
+Unable to save the skin with a reserved name
+== Skin kaydedilemiyor bu isimde zaten bir skin var
+
+No local servers found (ports %d-%d)
+== Yerel sunucu bulunamadı (bağlantı noktası %d-%d)
+
+[Hertz]
+Hz
+== Hz
+
+[skins]
+Body
+== Gövde
+
+[skins]
+Marking
+== İşaretleme
+
+[skins]
+Decoration
+== Dekorasyon
+
+[skins]
+Hands
+== El
+
+[skins]
+Feet
+== Ayak
+
+[skins]
+Eyes
+== Göz
+
+Some fonts could not be loaded. Check the local console for details.
+== Bazı fontlar yüklenemiyor. Detaylar için konsolu kontrol edin.
+
+Online friends (%d)
+== Çevrim içi arkadaşlar (%d)
+
+Add friends by entering their name below or by clicking their name in the player list.
+== Aşağıya isim girerek veya oyuncu listesinden isme tıklayarak arkadaş ekle.
+
+Add clanmates by entering their clan below and leaving the name blank.
+== Klan arkadaşlarınızı klanlarını aşağıya girerek ve isimlerini boş bırakarak ekleyin.
+
+Edit touch controls
+== Dokunmatik ayarlarını düzelt
+
+Close
+== Kapat
+
+Save changes
+== Değişiklikleri kaydet
+
+Error saving touch controls
+== Dokunmatik ayarları kaydedilirken bir hata oldu
+
+Could not save touch controls to file. See local console for details.
+== Dokunmatik ayarları dosyalara kaydedilemedi. Detaylar için yerel konsola bakın.
+
+Unsaved changes
+== Kaydedilmemiş değişiklikler
+
+Discard changes
+== Değişiklikleri iptal et
+
+Are you sure that you want to discard the current changes to the touch controls?
+== Dokunmatik ayarlarında ki değişiklikleri iptal etmek istediğinden emin misin?
+
+Are you sure that you want to reset the touch controls to default?
+== Dokunmatik ayarlarını varsayılan ayarlarına döndürmek istediğinden emin misin?
+
+Import from clipboard
+== Panodan içeri aktar
+
+Are you sure that you want to import the touch controls from the clipboard? This will overwrite your current touch controls.
+== Dokunmatik ayarlarını panodan içeri aktarmak istediğine emin misin? Bu şu anki kontrollerin üzerine yazılacak.
+
+Export to clipboard
+== Panodan dışarı aktar
+
+Direct touch input while ingame
+== Oyun içindeyken doğrudan dokunmatik giriş
+
+[Direct touch input]
+Disabled
+== Devre dışı
+
+[Direct touch input]
+Active action
+== Aktif aksiyon
+
+[Direct touch input]
+Aim
+== Aim
+
+[Direct touch input]
+Fire
+== Ateş
+
+[Direct touch input]
+Hook
+== Kanca
+
+Direct touch input while spectating
+== Gezinme modundayken dokunarak doğrudan giriş
+
+Error loading touch controls
+== Dokunmatik ayarları yüklenirken bir hata oluştu
+
+Could not load touch controls from file. See local console for details.
+== Dokunmatik ayarları dosyalardan yüklenemedi. Detaylar için konsola bakın.
+
+Could not load default touch controls from file. See local console for details.
+== Varsayılan dokunmatik ayarları dosyalardan yüklenemedi. Detaylar için konsola bakın.
+
+Could not load touch controls from clipboard. See local console for details.
+== Dokunmatik ayarları panodan yüklenemedi. Detaylar için konsola bakın.
+
+Width of your own hook collision line
+== Kendi kanca çarpışma çizginizin kalınlığı
+
+Width of others' hook collision line
+== Başkalarının kancalarının çarpışma çizgisi kalınlığı
+
+Preview 'Hook collisions' being pressed
+== Ön izleme 'Kanca çarpışmaları' gösteriliyor
+
+Aim
+== Aim
+
+Active: Fire
+== Aktif: Ateş etme
+
+Active: Hook
+== Aktif: Kanca
+
+"%s" is not compatible with pnglite and cannot be loaded by old DDNet versions:
+== "%s" pnglite ile uyumlu değil ve eski DDnet versiyonları tarafından yüklenemiyor:
+
+[Spectating Camera Mode Icon]
+AUTO
+== OTOMATİK
+
+Toggle auto camera
+== Otomatik kamerayı değiştir
+
+https://wiki.ddnet.org/wiki/Touch_controls
+== https://wiki.ddnet.org/wiki/Touch_controls
+
+Show client IDs in name plates
+== İstemci ID'sini isim kısmında göster
+
+Hook Strength
+== Kanca gücü
+
+Size of hook strength icon and number indicator
+== Kanca gücü simgesi ve sayı göstergesinin boyutu
+
+Key Presses
+== Tuş Basışları
+
+Size of key press icons
+== Tuşa basma simgesinin boyutu
+
+Server could not be started. Make sure to grant the notification permission in the app settings so the server can run in the background.
+== Sunucu başlatılamıyor. Sunucunun arka planda çalışması için ayarlardan bildirim iznini açtığınıza emin olun.
+
+Auto-sync player camera
+== Oyuncu kamerasını otomatik senkronize et
+
+[Auto camera]
+Disabled
+== Devre dışı
+
+[Auto camera]
+Enabled
+== Etkin
+
+[Auto camera]
+Unavailable for this player
+== Bu oyuncu için kullanılamıyor
+
+[Auto camera]
+Inactive
+== Aktif değil
+
+[Auto camera]
+Active
+== Aktif
+
+Loading maps…
+== Harita yükleniyor…
+
+Community
+== Topluluk
+
+[Team status]
+forbidden
+== yasak
+
+[Team status]
+solo
+== solo
+
+[Team status]
+allowed
+== izin verildi
+
+[Team status]
+required
+== gerekli
+
+Teams
+== Takımlar
+
+[Team size]
+minimum
+== minimum
+
+[Team size]
+maximum
+== maksimum
+
+Saves file
+== Kayıt dosyası
+
+Open the saves file
+== Kayıt dosyasını aç
+
+Show FPS
+== FPS'i göster
+
+Renders your frame rate in the top right
+== Kare hızını sağ üstte gösterir
+
+[Translation credits: Add your own name here when you update translations]
+English translation by the DDNet Team
+== Türkçe çeviri Learath2, ardadem, h-kaan, eghwand, Gokturk ve WarHammer tarafından yapıldı
+
+Show spectator cursor
+== İzlenenin imlecini göster
+
+[Graphics error]
+Out of VRAM. Try setting 'cl_skins_loaded_max' to a lower value or remove custom assets (skins, entities, etc.), especially those with high resolution.
+== VRAM bitmiş. 'cl_skins_loaded_max' değerini daha düşük bir değere ayarlamayı veya özel varlıkları (kaplamalar, varlıklar vb.), özellikle de yüksek çözünürlüklü olanları kaldırmayı deneyin.
+
+No demo with this filename exists
+== Bu isimle bir demo bulunmuyor
+
+This name cannot be used for files and folders
+== Bu isim dosya ve klasörler için kullanılamıyor
+
+Map size
+== Harita boyutu
+
+This skin name cannot be used.
+== Bu skin adı kullanılamıyor.
+
+Skin could not be loaded due to an error. Check the local console for details.
+== Skin bir sebepten dolayı yüklenemiyor. Detay için yerel konsolu kontrol et.
+
+Skin could not be found.
+== Skin bulunamadı.
+
+No skins match your filter criteria
+== Kriterlerine uygun skinler bulunamadı
+
+Show number of spectators
+== İzleyici sayısını göster
+
+[Show name plates]
+None
+== Hiçbiri
+
+[Show name plates]
+Own
+== Kendi
+
+[Show name plates]
+Others
+== Diğer
+
+[Show name plates]
+All
+== Hepsi
+
+Name plates offset
+== Oyuncu isimleri çıkıntısı
+
+Show friend icon in name plates
+== Arkadaş ikonunu oyuncu isimlerinde göster
+
+Show client IDs on a separate line
+== İstemci ID'lerini ayrı satırda göster
+
+Client IDs size
+== İstemci ID boyutu
+
+Show players' key presses
+== Oyuncu tuş basımlarını göster
+
+[Show players' key presses]
+None
+== Hiçbiri
+
+[Show players' key presses]
+Own
+== Kendi
+
+[Show players' key presses]
+Others
+== Diğer
+
+[Show players' key presses]
+All
+== Hepsi
+
+Preview player's name plate
+== Oyuncu ismini ön izle
+
+Preview dummy's name plate
+== Dummy ismini ön izle
+
+Dragger Outline Color
+== Dragger Ana hat Rengi
+
+Dragger Inner Color
+== Dragger İç Rengi
+
+[Spectating]
+Following %d: %s
+== İzleniyor %d: %s
+
+Loading map
+== Harita yükleniyor
+
+Error checking player name
+== Oyuncu adı kontrol edilirken hata oluştu
+
+Could not check for existing player with your name. Check your internet connection.
+== Adınıza sahip mevcut oyuncu olup olmadığı kontrol edilemedi. İnternet bağlantınızı kontrol edin.
+
+Press Ctrl+Shift+G to disable debug graphs.
+== Hata ayıklama grafiğini devre dışı bırakmak için Ctrl+Shift+G tuşlarına basın.
+
+Server could not be started
+== Sunucu başlatılamadı
+
+Could not get server list from master server
+== Ana sunucudan sunucu listesi alınamadı
+
+[Demo playback]
+Live
+== Canlı
+
+[Demo playback]
+Go to Live
+== Canlıya Geç
+
+Save all changes before turning off the editor?
+== Editör kapatılmadan önce tüm değişiklikler kaydedilsin mi?
+
+Layout
+== Düzen
+
+Visibility
+== Görünürlük
+
+Behavior
+== Davranış
+
+Delete button
+== Buton sil
+
+Are you sure that you want to delete this button?
+== Bu butonu silmek istediğine emin misin?
+
+Duplicate
+== Çoğalt
+
+Please save your changes before duplicating a button.
+== Bir butonu çoğaltmadan önce lütfen değişiklikleri kaydedin.
+
+No space for button
+== Buton için yeterli alan yok
+
+There is not enough space available to place another button.
+== Başka bir buton yerleştirmek için yeterli alan yok.
+
+Deselect
+== Seçimi iptal et
+
+You'll lose unsaved changes after deselecting.
+== Seçimi iptal ettikten sonra kaydedilmemiş değişiklikler kaybolacak.
+
+Width
+== Genişlik
+
+Height
+== Yükseklik
+
+Shape
+== Şekil
+
+[Touch button shape]
+Rectangle
+== Dikdörtgen
+
+[Touch button shape]
+Circle
+== Daire
+
+[Touch button label type]
+Plain
+== Düz
+
+[Touch button label type]
+Localized
+== Sabit
+
+[Touch button label type]
+Icon
+== Simge
+
+Behavior type
+== Davranış biçimi
+
+[Touch button behavior]
+Bind
+== Atama
+
+[Touch button behavior]
+Bind Toggle
+== Aç/Kapa
+
+[Touch button behavior]
+Predefined
+== Ön tanımlı
+
+Command
+== Komut
+
+Label
+== Başlık
+
+Label type
+== Başlık türü
+
+Add command
+== Komut ekle
+
+Delete command
+== Komut sil
+
+[Touch button visibility preview]
+Included
+== Dahil
+
+[Touch button visibility preview]
+Excluded
+== Hariç
+
+[Touch button visibility preview]
+Ignore
+== Yok say
+
+New button
+== Yeni buton
+
+Select button by touch
+== Butonu dokunarak seç
+
+No buttons match your filter criteria
+== Filtre kriterlerine uyan buton yok
+
+File
+== Dosya
+
+Buttons
+== Butonlar
+
+Active color
+== Aktif renk
+
+Inactive color
+== İnaktif renk
+
+Preview button visibility while the editor is active.
+== Editör aktifken önizleme butonunu göster.
+
+Show all buttons
+== Tüm butonları göster
+
+Save all changes before switching selected button?
+== Seçili butonu değiştirmeden önce tüm değişiklikler kaydedilsin mi?
+
+Discard
+== İptal et
+
+There is not enough space available for the button. Check its visibilities and size.
+== Buton için yeterli alan yok. Görünürlüğünü ve büyüklüğünü kontrol edin.
+
+Selected button not visible
+== Seçili buton görünmez
+
+The selected button is not visible. Do you want to deselect it or edit its visibility?
+== Seçili buton görünmez. Seçimi iptal etmek ya da görünürlüğünü değiştirmek ister misin?
+
+Edit
+== Düzenle
+
+Width and height are required to be within the range from %d to %d.
+== Genişlik ve yükseklik, %d ile %d aralığında olmalıdır.
+
+Button position is outside of the screen.
+== Buton pozisyonu ekranın dışında.
+
+The selected button is overlapping with other buttons.
+== Seçili buton diğer butonlarla çakışıyor.
+
+Wrong button settings
+== Hatalı buton ayarları
+
+[Touch button visibilities]
+Ingame
+== Oyun içi
+
+[Touch button visibilities]
+Zoom Allowed
+== Yakınlaştırma İzinli
+
+[Touch button visibilities]
+Vote Active
+== Oylama Aktif
+
+[Touch button visibilities]
+Dummy Allowed
+== Dummy İzinli
+
+[Touch button visibilities]
+Dummy Connected
+== Dummy bağlandı
+
+[Touch button visibilities]
+Rcon Authed
+== Rcon doğrulandı
+
+[Touch button visibilities]
+Demo Player
+== Demo Oynatıcı
+
+[Touch button visibilities]
+Extra Menu
+== Ekstra Menü
+
+[Predefined touch button behaviors]
+Ingame Menu
+== Oyun İçi Menü
+
+[Predefined touch button behaviors]
+Extra Menu
+== Ekstra Menü
+
+[Predefined touch button behaviors]
+Emoticon
+== İfade
+
+[Predefined touch button behaviors]
+Spectate
+== İzle
+
+[Predefined touch button behaviors]
+Swap Action
+== Eylemi Değiştir
+
+[Predefined touch button behaviors]
+Use Action
+== Eylemi Kullan
+
+[Predefined touch button behaviors]
+Joystick Action
+== Joystick Eylemi
+
+[Predefined touch button behaviors]
+Joystick Aim
+== Joystick Aim
+
+[Predefined touch button behaviors]
+Joystick Fire
+== Joystick Ateş
+
+[Predefined touch button behaviors]
+Joystick Hook
+== Joystick Kanca
+
+Chat background color
+== Sohbet arka plan rengi
+
+Censor profanity
+== Küfür Sansürü
+
+Download
+== İndir
+
+Team save in progress. You'll be able to load with '/load %s'
+== Takım kaydediliyor. '/load %s' ile yükleyebilirsiniz
+
+Team save in progress. You'll be able to load with '/load %s' if save is successful or with '/load %s' if it fails
+== Takım kaydediliyor. Kayıt başarılı olursa '/load %s', başarısız olursa '/load %s' ile yükleyebilirsiniz
+
+Team successfully saved by %s. The database connection failed, using generated save code instead to avoid collisions. Use '/load %s' to continue
+== Takım %s tarafından başarıyla kaydedildi. Veritabanı bağlantısı başarısız, çakışmayı önlemek için otomatik kayıt kodu kullanılıyor. Devam etmek için '/load %s' kullanın
+
+Team successfully saved by %s. The database connection failed, using generated save code instead to avoid collisions. Use '/load %s' on %s to continue
+== Takım %s tarafından başarıyla kaydedildi. Veritabanı bağlantısı başarısız, çakışmayı önlemek için otomatik kayıt kodu kullanılıyor. Devam etmek için '/load %s' komutunu %s sunucusunda kullanın
+
+Save failed!
+== Kayıt başarısız!
+
+[Important alert message]
+Press Esc or Tab to dismiss…
+== Kapatmak için Esc veya Tab basın…
+
+Server alert
+== Sunucu uyarısı
+
+Moderator alert
+== Moderatör uyarısı
+
+You will be disconnected from the server.
+== Sunucudan bağlantınız kesilecek.
+
+Are you sure that you want to disconnect and play this demo?
+== Bağlantıyı kesip bu demoyu oynatmak istediğinizden emin misiniz?
+
+Show background quads
+== Arka plan dörtgenlerini göster
+
+Scoreboard cursor
+== Skor tablosu imleci
+
+Add friend
+== Arkadaş ekle
+
+Unmute
+== Sessizi aç
+
+Mute
+== Sessize al
+
+Unmute emoticons
+== İfadeleri göster
+
+Mute emoticons
+== İfadeleri gizle
+
+There's an unsaved change in the touch controls editor, you might want to save it.
+== Dokunmatik ayarlarında kaydedilmemiş bir değişiklik var, kaydetmek isteyebilirsiniz.
+
+Start and connect to local server
+== Yerel sunucuyu başlat ve bağlan
+
+Add clan
+== Klan ekle
+
+Info
+== Bilgi
+
+Button browser
+== Buton tarayıcısı
+
+You can select buttons directly in the list below, or long press on a touch button on the screen to select it. You can also move and resize buttons by touch.
+== Butonları aşağıdaki listeden direkt seçebilirsiniz, ya da ekrandaki butona uzun basıp seçebilirsiniz. Ayrıca dokunarak butonların yerini değiştirebilir ve yeniden boyutlandırabilirsiniz.
+
+Preview visibilities
+== Görünürlüğü önizle
+
+You can manage your touch controls settings on this page. Only changes that are saved will be available after restarting the client. You can share your touch controls with others by exporting them to the clipboard.\n\nYou can find more detailed information about the touch controls on the DDNet Wiki.
+== Bu sayfada dokunmatik ayarlarını yönetebilirsiniz. Sadece kaydedilen değişiklikler istemciyi tekrar başlatınca geçerli olacak. Dokunmatik ayarlarınızı panoya kopyalayarak başkalarıyla paylaşabilirsiniz.\n\nDDNet Wiki'de dokunmatik kontrol ile ilgili daha detaylı bilgi edinebilirsiniz.
+
+Open DDNet Wiki
+== DDNet Wiki'yi aç
+
+Buttons with this behavior execute console commands like regular key binds.
+== Bu davranıştaki butonlar sıradan atamalar gibi konsol komutlarını çalıştırır.
+
+Buttons with this behavior cycle between executing one of two or more specified commands.
+== Bu davranışa sahip butonlar iki veya daha fazla belirlenmiş komuttan birini sırayla çalıştırır.
+
+Buttons with this behavior execute some predefined actions.
+== Bu davranışa sahip butonlar önceden belirlenmiş bazı eylemleri çalıştırır.
+
+Opens the ingame menu immediately when released.
+== Serbest bırakıldığında hemen oyun içi menüyü açar.
+
+The extra menu button which toggles visibility of buttons with "Extra Menu" visibilities. Also opens the ingame menu on long press.
+== "Ekstra Menü" görünürlüğüne sahip butonların görünürlüğünü değiştiren ekstra menü butonu. Ayrıca uzun basıldığında oyun içi menüyü açar.
+
+Opens the emoticon selector (this does not work with binds).
+== İfade seçiciyi açar (atamalarla çalışmaz).
+
+Opens the spectator menu (this does not work with binds).
+== İzleyici menüsünü açar (atamalarla çalışmaz).
+
+Swaps the active action (fire and hook) for direct touch input and virtual joysticks.
+== Aktif eylemi (ateş ve kanca) doğrudan dokunma girişi ve sanal kumanda ile değiştirir.
+
+Uses the active action with the current aiming position.
+== Aktif eylemi geçerli hedef konumuyla kullanır.
+
+Virtual joystick which uses the active action.
+== Aktif eylemi kullanan sanal kumanda.
+
+Virtual joystick which only aims without using an action.
+== Herhangi bir eylem kullanmadan hedef alan sanal kumanda.
+
+Virtual joystick which always uses fire.
+== Sürekli ateş eylemini kullanan sanal kumanda.
+
+Virtual joystick which always uses hook.
+== Sürekli kanca eylemini kullanan sanal kumanda.
+
+Player is ingame, i.e. not spectating.
+== Oyuncu oyunda, yani izleyicide değil.
+
+Zoom is allowed on this server.
+== Bu sunucuda yakınlaştırma serbest.
+
+A vote is currently active.
+== Şu an zaten bir oylama var.
+
+Dummy is allowed on this server.
+== Bu sunucuda dummy kullanmak serbest.
+
+Dummy is currently connected.
+== Dummy şu anda bağlı.
+
+Player is currently authed in rcon.
+== Oyuncu şu anda rcon'da doğrulandı.
+
+Demo player is currently active.
+== Demo oynatıcı şu anda aktif.
+
+The extra menu with the given number is activated.
+== Belirtilen sayıda ekstra menü aktif edildi.
+
+Joining Tutorial server
+== Öğretici sunucuya bağlanılıyor
+
+There are no Tutorial servers available
+== Erişilebilir Öğretici sunucu yok
+
+Retrying…
+== Tekrar deneniyor…
+
+Error joining Tutorial server
+== Öğretici sunucuya katılırken hata
+
+Could not find a Tutorial server. Check your internet connection.
+== Öğretici sunucu bulunamadı. İnternet bağlantınızı kontrol edin.
+
+You're playing on a local server because no online Tutorial server could be found.\n\nYour record will only be saved locally.
+== Çevrimiçi Öğretici sunucu bulunamadığı için yerel sunucuda oynuyorsunuz.\n\nRekorunuz sadece yerel olarak kaydedilecek.
+
+Could not find online Tutorial server.\nStarting and connecting to local server…
+== Çevrimiçi Öğretici sunucu bulunamadı.\nYerel sunucu başlatılıp bağlanılıyor…
+
+Waiting for local server to stop…
+== Yerel sunucunun kapanması bekleniyor…
+
+Waiting for local server to start…
+== Yerel sunucunun başlatılması bekleniyor…
+
+Error loading communities
+== Toplulukları yüklerken hata
+
+Click to remove this community from your favorites.
+== Bu topluluğu favorilerden çıkarmak için tıkla.
+
+Click to add this community to your favorites.
+== Bu topluluğu favorilere eklemek için tıkla.
+
+Update Rate
+== Yenileme Oranı
+
+Save power by lowering update rate (higher input latency)
+== Yenileme oranını düşürerek tasarruf et (daha fazla girdi gecikmesi)
+
+Colors of the hook collision line:
+== Kanca çizgisi renkleri:
+
+[Hook collision line color]
+When nothing is hookable
+== Hiçbir şey kancalanabilir olduğunda
+
+[Hook collision line color]
+When something is hookable
+== Kancalanabilir bir şey olduğunda
+
+[Hook collision line color]
+When a Tee is hookable
+== Bir Tee kancalanabilir olduğunda
+
+[Hook collision line color]
+Hook collision line tip
+== Kanca çizgisi ucu
+
+Refresh the demo list
+== Demo listesini yenile
+
+Open the selected folder
+== Seçili dosyayı aç
+
+Play the selected demo
+== Seçili demoyu oynat
+
+Prediction margin
+== Tahmin etme payı
+
+Predict events (experimental)
+== Olayları tahmin et (deneysel)
+
+[Direct touch input]
+Relative aim
+== 
+
+[Predefined touch button behaviors]
+Joystick Relative Aim
+== 
+
+Virtual joystick which only aims and moves the mouse pointer relatively.
+== 
+
+[AntiPing: predict other players]
+Off
+== 
+
+[AntiPing: predict other players]
+All
+== 
+
+[AntiPing: predict other players]
+Interact
+== 
+
+Always predict frozen players
+== 
+
+No country flags match your filter criteria
+== 
+
+Account
+== Hesap
+
+Remember me
+== Beni hatırla
+
+Signing in...
+== Giriş yapılıyor...
+
+Sign in
+== Giriş yap
+
+Credits
+== Emeği geçenler
+
+aimbot: god mode has the aim
+== aimbot: nişanı god mode kullanıyor
+
+aimbot: this weapon is not ticked
+== aimbot: bu silah tick'lenmiyor
+
+aimbot: the aim is in use by something unticked
+== aimbot: nişanı tick'lenmeyen bir şey kullanıyor
+
+aimbot: picked #%d but no angle reaches them
+== aimbot: #%d seçildi ama hiçbir açı ona ulaşmıyor
+
+aimbot: nobody  (%d seen, %d far, %d behind, %d walled, %d no shot)
+== aimbot: kimse yok  (%d görüldü, %d uzak, %d arkada, %d duvar ardı, %d atış yok)
+
+Reset all
+== Tümünü sıfırla
+
+Reset Null settings
+== Null ayarlarını sıfırla
+
+Reset every Null setting to its default value?
+== Tüm Null ayarları varsayılan değerlerine döndürülsün mü?
+
+Reset
+== Sıfırla
+
+Cancel
+== İptal
+
+path: %d ticks
+== yol: %d tick
+
+path: off
+== yol: kapalı
+
+god mode: on
+== god mode: açık
+
+god mode: off
+== god mode: kapalı
+
+fly mode: on
+== uçuş modu: açık
+
+fly mode: off
+== uçuş modu: kapalı
+
+Survival
+== Hayatta Kalma
+
+Combat
+== Savaş
+
+Aimbot
+== Aimbot
+
+Vision
+== Görüş
+
+Misc
+== Çeşitli
+
+Binds
+== Tuşlar
+
+Diagnostics
+== Teşhis
+
+Warlist
+== Savaş Listesi
+
+Hook
+== Hook
+
+Hammer
+== Çekiç
+
+Pistol
+== Tabanca
+
+Shotgun
+== Pompalı
+
+Grenade
+== Bomba
+
+Laser
+== Lazer
+
+Reset this group to its defaults
+== Bu grubu varsayılanlarına döndür
+
+Collapse this group
+== Bu grubu daralt
+
+Expand this group
+== Bu grubu genişlet
+
+Never die
+== Asla ölme
+
+Automatically saves you at the last possible moment.
+== Seni mümkün olan son anda otomatik olarak kurtarır.
+
+Activate when danger is within
+== Tehlike şu mesafeye girince devreye gir
+
+ ticks
+==  tick
+
+Return control once safer by
+== Şu kadar güvenli olunca kontrolü geri ver
+
+Watch your input for
+== Girdini şu kadar izle
+
+Wait for the last tick that can save you
+== Seni kurtarabilecek son tick'i bekle
+
+Minimum safety margin
+== En az güvenlik payı
+
+Penalty per frozen tick
+== Donmuş her tick için ceza
+
+Hook release
+== Hook bırakma
+
+Releases a hook that is dragging you into danger.
+== Seni tehlikeye sürükleyen hook'u bırakır.
+
+Hold the release for
+== Bırakmayı şu kadar sürdür
+
+Evaluate a release over
+== Bırakmayı şu süre üzerinden değerlendir
+
+Position hold
+== Konum koruma
+
+The spot it defends, and how far you can carry it with you.
+== Savunduğu nokta ve onu yanında ne kadar taşıyabileceğin.
+
+Hold position
+== Konumu koru
+
+Allowed drift radius
+== İzin verilen kayma yarıçapı
+
+Your keys move it at
+== Tuşların onu şu hızla taşır
+
+Maximum lead distance
+== En fazla ileri mesafe
+
+Reflexes
+== Refleksler
+
+How much earlier it reacts when something affects you.
+== Sana bir şey etki ettiğinde ne kadar erken tepki verir.
+
+React earlier at high speed
+== Yüksek hızda daha erken tepki ver
+
+React earlier when hit
+== Vurulduğunda daha erken tepki ver
+
+React earlier while hooked
+== Hook'landığında daha erken tepki ver
+
+Resist being dragged
+== Sürüklenmeye karşı koy
+
+Refuse a step off the edge within
+== Kenardan adım atmayı şu mesafede reddet
+
+Refuse a bad hook within
+== Kötü biten hook'u şu mesafede reddet
+
+Decision making
+== Karar verme
+
+How far ahead a rescue is judged, and how much your input counts.
+== Bir kurtuluşun ne kadar ileriden değerlendirildiği ve girdinin ağırlığı.
+
+Plan a rescue over
+== Kurtuluşu şu süre üzerinden planla
+
+Respect for your input
+== Girdine verilen önem
+
+Penalty for changing its decision
+== Kararını değiştirme cezası
+
+Penalty for ending a rescue at speed
+== Kurtuluşu hızlıyken bitirme cezası
+
+Penalty for being saved elsewhere
+== Başka yerde kurtarılma cezası
+
+Coast on after a rescue for
+== Kurtuluştan sonra şu kadar süzül
+
+Full-speed penalty near danger at
+== Tehlike yakınında tam hız cezası
+
+Reward returning control to you
+== Kontrolü sana geri vermeyi ödüllendir
+
+Fight harder in crowds
+== Kalabalıkta daha sıkı savaş
+
+Searches deeper and further for an escape when surrounded.
+== Etrafın sarıldığında çıkış için daha derin ve uzağa bakar.
+
+Simulate a rescue over
+== Kurtuluşu şu süre boyunca simüle et
+
+Search one move deeper from the best option
+== En iyi seçenekten bir hamle daha derine bak
+
+Action costs
+== Eylem maliyetleri
+
+Relative cost of each move; a costly one can still be chosen.
+== Her hamlenin göreli maliyeti; pahalı bir hamle yine de seçilebilir.
+
+Prefer the smallest action
+== En küçük hamleyi tercih et
+
+Prefer moving over hooking
+== Hook yerine yürümeyi tercih et
+
+Avoid hooking players
+== Oyunculara hook atmaktan kaçın
+
+Penalty for releasing a held hook
+== Tutulan bir hook'u bırakma cezası
+
+Penalty for using your air jump
+== Hava zıplamasını kullanma cezası
+
+Avoid ending up against a wall
+== Duvara yapışıp kalmaktan kaçın
+
+Search deeper when stuck, from
+== Sıkışınca daha derine bak, şundan
+
+Keep the dummy alive too
+== Dummy'yi de hayatta tut
+
+Runs survival on the tee you are not controlling, using your settings.
+== Kontrol etmediğin tee'de hayatta kalmayı senin ayarlarınla çalıştırır.
+
+The tee you are not controlling keeps itself alive using everything above - the same detection, dodging and reflexes. Turn it off for the serial killer, which needs freedom to move.
+== Kontrol etmediğin tee, yukarıdaki her şeyle - aynı algılama, kaçınma ve reflekslerle - kendini hayatta tutar. Serbest hareket etmesi gereken seri katil için kapat.
+
+Dodging shots
+== Atışlardan kaçınma
+
+Airborne shots are simulated, so dodging is precise.
+== Havadaki atışlar simüle edilir, böylece kaçış isabetlidir.
+
+Watch for shots within
+== Şu mesafedeki atışları izle
+
+Hammer avoidance
+== Çekiç menzilinden kaçınma
+
+A hammer hits instantly, so distance is the only defense.
+== Çekiç anında vurur; tek savunma mesafedir.
+
+Only whoever is hooking you
+== Sadece seni hook'layan
+
+Anyone holding a hammer
+== Elinde çekiç olan herkes
+
+Detect it from
+== Şu mesafeden algıla
+
+How strongly it avoids that range
+== O menzilden ne kadar sıkı kaçınır
+
+Show the range
+== Menzili göster
+
+Someone moves you without your input.
+== Biri seni senin isteğin olmadan hareket ettirir.
+
+Only when idle
+== Sadece hareketsizken
+
+Also during a fight
+== Savaş sırasında da
+
+How strongly it pulls you back
+== Seni ne kadar sıkı geri çeker
+
+Keep trying to return for
+== Geri dönmeyi şu kadar dene
+
+Keep the return path clear of freeze by
+== Dönüş yolunu dondan şu kadar uzak tut
+
+Hook counter
+== Hook karşılığı
+
+When hooked, positions you on the side of them you want.
+== Hook'landığında seni onların istediğin tarafına yerleştirir.
+
+Aim past them by
+== Onların şu kadar ötesine nişan al
+
+How strongly it aims for that spot
+== O noktaya ne kadar sıkı gider
+
+Serial killer
+== Seri Katil
+
+Takes control to hunt. Never die keeps you alive while it works.
+== Avlanmak için kontrolü alır. Çalışırken Asla Ölme seni hayatta tutar.
+
+At crosshair
+== Nişangâhta
+
+Nearest
+== En yakın
+
+Locked only
+== Sadece kilitli
+
+War list
+== Savaş listesi
+
+Attack list
+== Saldırı listesi
+
+Same as main
+== Ana ile aynı
+
+Hunts on the tee you are not controlling, with its own target choice.
+== Kontrol etmediğin tee üzerinde, kendi hedef seçimiyle avlanır.
+
+The tee you are not controlling picks its own target and works it using the weapons and footing above. Enable Never die for the dummy too, or it will die doing this.
+== Kontrol etmediğin tee kendi hedefini seçer ve yukarıdaki silah ve konumlanma ayarlarıyla işler. Dummy için de Asla Ölme'yi aç, yoksa bunu yaparken ölür.
+
+Welcome, %s
+== Hoş geldin, %s
+
+Status HUD
+== Durum HUD'u
+
+A corner panel showing which Null features are active.
+== Hangi Null özelliklerinin aktif olduğunu köşede gösteren panel.
+
+Top left
+== Sol üst
+
+Top right
+== Sağ üst
+
+Bottom left
+== Sol alt
+
+Bottom right
+== Sağ alt
+
+Middle left
+== Orta sol
+
+Middle right
+== Orta sağ
+
+Only active
+== Sadece açık olanlar
+
+All, with marks
+== Tümü, işaretli
+
+Also show inactive features
+== Kapalı özellikleri de göster
+
+Never die (dummy)
+== Asla ölme (dummy)
+
+Serial killer (dummy)
+== Seri katil (dummy)
+
+Warlist: type a name, e.g. !attack SomePlayer
+== Savaş listesi: bir isim yaz, örn. !attack BirOyuncu
+
+Warlist: '%s' added to attack
+== Savaş listesi: '%s' saldırıya eklendi
+
+Warlist: '%s' is already on attack
+== Savaş listesi: '%s' zaten saldırıda
+
+Warlist: '%s' removed from attack
+== Savaş listesi: '%s' saldırıdan çıkarıldı
+
+Warlist: '%s' was not on attack
+== Savaş listesi: '%s' saldırıda değildi
+
+Move on to the next target
+== Bir sonraki hedefe geç
+
+Chase targets within
+== Şu mesafedeki hedefleri kovala
+
+Lead the target by
+== Hedefin önüne şu kadar nişan al
+
+Give up after being stuck for
+== Şu kadar sıkışınca vazgeç
+
+Hold them with the hook
+== Onları hook ile tut
+
+Hammer at point-blank range
+== Yakın mesafede çekiçle vur
+
+Use the grenade in between
+== Arada bombayı kullan
+
+Never hammer a frozen player
+== Donmuş oyuncuya asla çekiç atma
+
+Push them toward the freeze
+== Onları dona doğru sür
+
+Prefer dragging over hitting by
+== Vurmak yerine sürüklemeyi şu kadar tercih et
+
+Carry a frozen player up to
+== Donmuş oyuncuyu şu kadar taşı
+
+Value its own footing by
+== Kendi zeminine şu kadar değer ver
+
+Value being right on top of them by
+== Tam üstlerinde olmaya şu kadar değer ver
+
+Value their possible retaliation by
+== Karşılık verebilmelerine şu kadar değer ver
+
+Count targets within
+== Şu mesafedeki hedefleri say
+
+Never target a friend
+== Asla bir arkadaşı hedef alma
+
+Highlight the target
+== Hedefi işaretle
+
+Serial killer on the dummy
+== Dummy'de seri katil
+
+Hunts on the tee you are not controlling, using your settings.
+== Kontrol etmediğin tee'de senin ayarlarınla avlanır.
+
+Let the dummy hunt your own tee
+== Dummy'nin kendi tee'ni avlamasına izin ver
+
+The tee you are not controlling picks a target and works it using everything above - the same target rules, weapons and footing. Enable Never die for the dummy too, or it will die doing this.
+== Kontrol etmediğin tee bir hedef seçer ve yukarıdaki her şeyle - aynı hedef kuralları, silahlar ve zeminle - işler. Dummy için de Asla Ölme'yi aç, yoksa bunu yaparken ölür.
+
+Weapon defense
+== Silahla savunma
+
+Uses your own weapons to get you out of trouble.
+== Seni beladan çıkarmak için kendi silahlarını kullanır.
+
+Fire your grenade to save yourself
+== Kendini kurtarmak için bomba at
+
+Hammer back at point-blank range
+== Yakın mesafede çekiçle karşılık ver
+
+Switch to a better weapon to survive
+== Hayatta kalmak için daha iyi silaha geç
+
+Aim assist
+== Nişan yardımı
+
+Six independent toggles - the hook is one of them.
+== Altı bağımsız anahtar - hook da bunlardan biri.
+
+Aims at a target for you, without moving your crosshair.
+== Nişangâhını oynatmadan senin için bir hedefe nişan alır.
+
+Stay on the current target
+== Mevcut hedefte kal
+
+Switch only if another is better by
+== Bir diğeri şu kadar daha iyiyse geç
+
+Nearest to crosshair
+== Nişangâha en yakın
+
+Nearest to you
+== Sana en yakın
+
+Field of view
+== Görüş açısı
+
+Only target within
+== Sadece şu açı içindeki hedefler
+
+Don't show
+== Gösterme
+
+Always show
+== Her zaman göster
+
+Show only when held
+== Sadece eldeyken göster
+
+Cone opacity
+== Koni saydamlığı
+
+Aim for maximum knockback
+== Maksimum geri tepme için nişan al
+
+Only closer than
+== Sadece şundan yakınsa
+
+Use each weapon's true range
+== Her silahın gerçek menzilini kullan
+
+Ignore targets behind a wall
+== Duvar ardındaki hedefleri yok say
+
+Bounce lasers off walls
+== Lazeri duvarlardan sektir
+
+Lob grenades over walls
+== Bombayı duvar aşırı at
+
+Lead moving targets
+== Hareketli hedeflere önden nişan al
+
+Aim lines
+== Nişan çizgileri
+
+Shows where a shot would go before it is fired.
+== Bir atışın atılmadan önce nereye gideceğini gösterir.
+
+Only my own tee
+== Sadece kendi tee'm
+
+Opacity
+== Saydamlık
+
+Trace a fired shot for
+== Atılan atışı şu kadar izle
+
+Projectile lines
+== Mermi çizgileri
+
+Traces projectiles already in the air.
+== Halihazırda havada olan mermileri izler.
+
+Only my own projectiles
+== Sadece kendi mermilerim
+
+Projectile
+== Mermi
+
+Trace a projectile for
+== Bir mermiyi şu kadar izle
+
+Predicted path
+== Tahmini yol
+
+Shows where you are really heading, using the real physics.
+== Gerçek fizikle, gerçekte nereye gittiğini gösterir.
+
+Prediction length
+== Tahmin uzunluğu
+
+Line width
+== Çizgi kalınlığı
+
+Fade out toward the far end
+== Uzak uca doğru soldur
+
+Glow
+== Parıltı
+
+Moving light pulses
+== Hareketli ışık darbeleri
+
+Pulse speed
+== Darbe hızı
+
+Stop the path when frozen and still
+== Donup durunca yolu durdur
+
+Markers
+== İşaretler
+
+Key moments along the path worth highlighting.
+== Yol üzerinde vurgulanmaya değer önemli anlar.
+
+Freeze entry point
+== Dona giriş noktası
+
+Kill tile hit
+== Öldürme karosu teması
+
+End of path
+== Yolun sonu
+
+Ground contact
+== Zemin teması
+
+Hook attach point
+== Hook tutunma noktası
+
+Also show the dummy's path
+== Dummy'nin yolunu da göster
+
+Colors
+== Renkler
+
+The line under the logo previews this palette.
+== Logonun altındaki çizgi bu paleti önizler.
+
+Path color near the tee
+== Tee'ye yakın yol rengi
+
+Path color far ahead
+== İleride yol rengi
+
+Path color while frozen
+== Donmuşken yol rengi
+
+Kill marker color
+== Öldürme işareti rengi
+
+Automation
+== Otomasyon
+
+Small actions performed for you, on top of your own input.
+== Girdinin üstüne, senin için yapılan küçük hamleler.
+
+Auto fire
+== Otomatik ateş
+
+Auto rehook
+== Otomatik yeniden hook
+
+Protections
+== Korumalar
+
+What this client reports about itself to a server.
+== Bu istemcinin sunucuya kendisi hakkında bildirdikleri.
+
+Randomize timeout code
+== Timeout kodunu rastgeleleştir
+
+Version spoofing
+== Sürüm sahteleme
+
+What version this build reports to a server.
+== Bu yapının sunucuya bildirdiği sürüm.
+
+Report as
+== Şu olarak bildir
+
+DDNet, no build hash
+== DDNet, yapı özeti olmadan
+
+Version number
+== Sürüm numarası
+
+Fake aim
+== Sahte nişan
+
+Reports a different aim direction than the one you use.
+== Sunucuya, kullandığından farklı bir nişan yönü bildirir.
+
+Mouse
+== Fare
+
+Robot
+== Robot
+
+Spin
+== Dönme
+
+Random
+== Rastgele
+
+Reverse
+== Ters
+
+Turn speed
+== Dönme hızı
+
+°/s
+== °/s
+
+Send on every tick it moves
+== Hareket ettiği her tick'te gönder
+
+Preview what others see
+== Başkalarının gördüğünü önizle
+
+Other
+== Diğer
+
+Miscellaneous options that change what this client sends.
+== Bu istemcinin gönderdiğini değiştiren çeşitli seçenekler.
+
+Kill on freeze
+== Donunca kendini öldür
+
+Kill on deep freeze
+== Derin donunca kendini öldür
+
+Hide chat bubble
+== Sohbet balonunu gizle
+
+Keep playing while the menu is open
+== Menü açıkken oynamaya devam et
+
+Fly mode
+== Uçuş modu
+
+You steer a marker and the tee is held on it.
+== Bir işareti yönetirsin, tee ona sabitlenir.
+
+Marker speed
+== İşaret hızı
+
+Lookahead
+== İleri bakış
+
+Check this far beyond each move
+== Her hamlenin şu kadar ötesini kontrol et
+
+Pathfinding
+== Rota bulma
+
+Routes around obstacles instead of into them.
+== Engellerin içinden değil, etrafından geçer.
+
+Show the route
+== Rotayı göster
+
+Keep the route out of freeze
+== Rotayı dondan uzak tut
+
+Recalculate every
+== Şu aralıkla yeniden hesapla
+
+How much of the map it scans
+== Haritanın ne kadarını tarar
+
+Larger is more thorough but slower.
+== Daha büyük daha kapsamlı ama daha yavaştır.
+
+Surface scan resolution
+== Yüzey tarama çözünürlüğü
+
+Simulated surroundings
+== Simüle edilen çevre
+
+Profiles
+== Profiller
+
+Save all settings under a name; the file is yours to share.
+== Tüm ayarları bir isim altında kaydet; dosya paylaşmak için senindir.
+
+Profile name
+== Profil adı
+
+my settings
+== ayarlarım
+
+Save
+== Kaydet
+
+Load
+== Yükle
+
+Delete
+== Sil
+
+Folder
+== Klasör
+
+No profiles saved yet
+== Henüz kayıtlı profil yok
+
+Bind a key to toggle a feature on and off. Fly mode also has a hold key: it flies while held and stops when released. A feature your plan does not include cannot be bound.
+== Bir özelliği açıp kapatmak için tuş ata. Uçuş modunun bir de basılı tutma tuşu vardır: basılıyken uçar, bırakınca durur. Planına dahil olmayan bir özellik bağlanamaz.
+
+Debug overlay
+== Hata ayıklama katmanı
+
+A death takes one tick; the twenty before it explain why.
+== Bir ölüm bir tick sürer; öncesindeki yirmi tick nedenini açıklar.
+
+Ring around the tee while it acts
+== Çalışırken tee'nin etrafına halka çiz
+
+Write the last 100 ticks to a file on death
+== Öldüğünde son 100 tick'i dosyaya yaz
+
+Fight replay
+== Savaş tekrarı
+
+Records both tees, the projectiles and a snapshot of the tiles.
+== Her iki tee'yi, mermileri ve karoların anlık görüntüsünü kaydeder.
+
+Off
+== Kapalı
+
+When you finish
+== İşin bittiğinde
+
+And when you finish someone off
+== Ve birini bitirdiğinde
+
+More thorough, at the cost of frame time.
+== Kare süresi pahasına daha kapsamlı.
+
+But watch players within
+== Ama şu mesafedeki oyuncuları izle
+
+Assume other players are attacking
+== Diğer oyuncuların saldırdığını varsay
+
+Ads
+== Reklamlar
+
+Occasionally whispers nullclient.fun to a random player. Upgrade to make this optional.
+== Ara sıra rastgele bir oyuncuya nullclient.fun fısıldar. İsteğe bağlı yapmak için yükselt.
+
+REQUIRED
+== ZORUNLU
+
+Whisper Null to strangers on the server
+== Sunucudaki yabancılara Null'ı fısılda
+
+Off by default. Turn on to occasionally whisper nullclient.fun to a random player and help spread the client.
+== Varsayılan olarak kapalı. Ara sıra rastgele bir oyuncuya nullclient.fun fısıldayıp istemcinin yayılmasına yardımcı olmak için aç.
+
+Categories
+== Kategoriler
+
+New category
+== Yeni kategori
+
+Add
+== Ekle
+
+Category color
+== Kategori rengi
+
+war is permanent
+== savaş kalıcıdır
+
+Delete category
+== Kategoriyi sil
+
+Members of '%s'
+== '%s' üyeleri
+
+No one here yet
+== Henüz kimse yok
+
+Players
+== Oyuncular
+
+Join a server to see players
+== Oyuncuları görmek için bir sunucuya katıl
+
+Warlist: type a name, e.g. !war SomePlayer
+== Savaş listesi: bir isim yaz, örn. !war OyuncuAdı
+
+Warlist: '%s' added to war
+== Savaş listesi: '%s' savaşa eklendi
+
+Warlist: '%s' is already at war
+== Savaş listesi: '%s' zaten savaşta
+
+Warlist: '%s' removed from war
+== Savaş listesi: '%s' savaştan çıkarıldı
+
+Warlist: '%s' was not at war
+== Savaş listesi: '%s' savaşta değildi
+
+Draw the path your held input leads to
+== Basılı tuttuğun girdinin götürdüğü yolu çiz
+
+How far ahead the path is simulated, in ticks (50 ticks = 1 second)
+== Yolun ne kadar ileri simüle edildiği, tick (50 tick = 1 saniye)
+
+Width of the path line
+== Yol çizgisinin kalınlığı
+
+Opacity of the path line
+== Yol çizgisinin saydamlığı
+
+Make the path thinner and fainter further ahead
+== Yolu ileriye doğru inceltip soldur
+
+Draw a soft glow around the path
+== Yolun etrafına yumuşak bir parıltı çiz
+
+Animate light pulses moving along the path
+== Yol boyunca ilerleyen ışık darbeleri canlandır
+
+Speed of the light pulses along the path
+== Yol boyunca ışık darbelerinin hızı
+
+Stop the path once the tee rests in freeze
+== Tee donup durunca yolu durdur
+
+Also draw the path of the dummy
+== Dummy'nin yolunu da çiz
+
+Mark where the tee enters freeze
+== Tee'nin dona girdiği noktayı işaretle
+
+Mark where the tee would hit a kill tile
+== Tee'nin öldürme karosuna çarpacağı noktayı işaretle
+
+Mark the end of the predicted path
+== Tahmini yolun sonunu işaretle
+
+Mark where the tee touches ground
+== Tee'nin zemine değdiği yerleri işaretle
+
+Mark where the hook attaches
+== Hook'un tutunduğu yerleri işaretle
+
+Draw the Null backdrop behind the menus instead of the map
+== Menülerin arkasına harita yerine Null arka planını çiz
+
+Take over your input at the last tick that still avoids death
+== Ölümü hâlâ önleyen son tick'te girdini devral
+
+Run the same survival on the tee you are not controlling
+== Kontrol etmediğin tee'de aynı hayatta kalmayı çalıştır
+
+How far ahead your input is simulated to check if it kills you, in ticks
+== Girdinin seni öldürüp öldürmediğini görmek için ne kadar ileri simüle edildiği, tick
+
+How close to death god mode waits before taking over, in ticks
+== God mode'un devreye girmeden önce ölüme ne kadar yaklaşmayı beklediği, tick
+
+How far ahead a rescue is simulated, in ticks
+== Bir kurtuluşun ne kadar ileri simüle edildiği, tick
+
+Search deeper for an escape when surrounded (uses more CPU)
+== Etrafın sarıldığında çıkış için daha derin ara (daha çok CPU)
+
+How far a rescue is simulated during the deeper search, in ticks
+== Derin arama sırasında kurtuluşun ne kadar simüle edildiği, tick
+
+How many top moves are explored further during the deeper search
+== Derin arama sırasında kaç iyi hamlenin daha derine bakıldığı
+
+How much god mode favours the keys you are holding
+== God mode'un basılı tuttuğun tuşları ne kadar öncelediği
+
+How hard god mode keeps your ground, as a percentage of fly mode's hold
+== God mode'un zeminini ne kadar sıkı koruduğu (uçuş modu tutuşunun yüzdesi)
+
+How much safer things must look before god mode hands control back, in ticks
+== God mode'un kontrolü geri vermesi için ne kadar güvenli olması gerektiği, tick
+
+How fast your keys move the held spot, in units per second
+== Tuşlarının tutulan noktayı ne kadar hızlı taşıdığı, birim/saniye
+
+How far ahead of the tee the held spot may be dragged, in world units
+== Tutulan noktanın tee'nin ne kadar önüne çekilebileceği, birim
+
+Penalty for god mode changing its own plan, versus contradicting you
+== God mode'un kendi planını değiştirme cezası (seninle çelişmeye karşı)
+
+Free drift radius around the held spot, in world units
+== Tutulan nokta etrafındaki serbest kayma yarıçapı, birim
+
+Penalty for leftover speed at the end of a rescue
+== Bir kurtuluşun sonundaki artık hızın cezası
+
+How much a frozen tick is worth avoiding; 0 ignores freeze
+== Donmuş bir tick'ten kaçınmanın değeri; 0 donmayı yok sayar
+
+Ignore entities beyond this range; 0 simulates only your tee, in world units
+== Bu menzilin ötesindeki varlıkları yok say; 0 sadece kendi tee'ni simüle eder, birim
+
+How much of what other players could do is assumed (0-2)
+== Diğer oyuncuların yapabileceklerinin ne kadarının varsayıldığı (0-2)
+
+How far away another tee is kept in the simulation, in world units
+== Başka bir tee'nin simülasyonda ne kadar uzağa kadar tutulduğu, birim
+
+How many ticks earlier it reacts while a hook is attached to you
+== Sana hook takılıyken kaç tick daha erken tepki verdiği
+
+How finely surroundings are scanned for hookable surfaces
+== Çevrenin hook'lanabilir yüzeyler için ne kadar ince tarandığı
+
+Show a ring around the tee while god mode is steering
+== God mode yönlendirirken tee'nin etrafında bir halka göster
+
+Record the last 100 ticks of god mode's decisions and dump them on death
+== God mode kararlarının son 100 tick'ini kaydet ve ölünce döküm al
+
+Show what god mode is thinking above the tee
+== God mode'un ne düşündüğünü tee'nin üstünde göster
+
+Before planning, wait for the last tick where simply releasing the hook still saves you
+== Plan yapmadan önce, sadece hook'u bırakmanın seni hâlâ kurtaracağı son tick'i bekle
+
+How long a hook release keeps hold, in ticks
+== Bir hook bırakmasının ne kadar süre tutulacağı, tick
+
+How long a release is evaluated over; 0 uses the rescue window, in ticks
+== Bir bırakmanın ne kadar süre değerlendirildiği; 0 kurtuluş penceresini kullanır, tick
+
+Penalty per world unit between you and where a rescue leaves you
+== Seninle bir kurtuluşun seni bıraktığı yer arasındaki her birim için ceza
+
+Score a rescue as if your keys resume when it ends
+== Bir kurtuluşu, bittiğinde tuşların devreye girecekmiş gibi puanla
+
+Hand over only on the last tick that still has an escape
+== Sadece hâlâ bir çıkışı olan son tick'te devret
+
+How far ahead a hook you are about to throw is checked, in ticks; 0 off
+== Atmak üzere olduğun hook'un ne kadar ileri kontrol edildiği, tick; 0 kapalı
+
+How many ticks are played before re-checking whether a rescue is still possible
+== Bir kurtuluşun hâlâ mümkün olup olmadığı yeniden sorulmadan önce kaç tick oynandığı
+
+How far ahead a grenade you are about to fire is checked, in ticks; 0 off
+== Atmak üzere olduğun bombanın ne kadar ileri kontrol edildiği, tick; 0 kapalı
+
+How far ahead a step is checked so a tap cannot carry you over an edge, in ticks; 0 off
+== Bir dokunuşun seni kenardan geçirmemesi için adımın ne kadar ileri kontrol edildiği, tick; 0 kapalı
+
+How much your speed brings the reaction earlier, as a percentage of a tick per unit
+== Hızının tepkiyi ne kadar öne çektiği (birim başına tick yüzdesi)
+
+Extra reaction brought forward at high speed, scaling with speed squared
+== Yüksek hızda öne çekilen ek tepki (hızın karesiyle ölçeklenir)
+
+How much a sudden velocity change brings the reaction earlier
+== Ani bir hız değişiminin tepkiyi ne kadar öne çektiği
+
+Treat contact range (a hammer swing, a point-blank blast) as ground to avoid
+== Temas menzilini (çekiç vuruşu, yakın patlama) kaçınılacak zemin say
+
+Who counts as a threat: 0 only whoever is hooking you, 1 anyone with a hammer or grenade
+== Kimin tehdit sayılacağı: 0 sadece seni hook'layan, 1 çekiç veya bombası olan herkes
+
+How far ahead your input is checked for walking into a swing, in ticks
+== Girdinin bir vuruşa doğru yürüyüp yürümediğinin ne kadar ileri kontrol edildiği, tick
+
+While airborne, get above someone aiming a grenade at you
+== Havadayken sana bomba nişanlayan birinin üstüne çık
+
+How near someone with a grenade must be to be watched, in world units
+== Bombası olan birinin izlenmesi için ne kadar yakın olması gerektiği, birim
+
+Penalty for a tick where their grenade would land
+== Bombalarının düşeceği yerde geçirilen bir tick'in cezası
+
+How far a blast can move you, in world units
+== Bir patlamanın seni ne kadar hareket ettirebileceği, birim
+
+How wide a fan of directions counts as behind you, in degrees
+== Arkanda sayılan yön yelpazesinin genişliği, derece
+
+How near someone with a grenade must be to count, in world units
+== Bombası olan birinin sayılması için ne kadar yakın olması gerektiği, birim
+
+How far ahead someone walking a grenade at you is tracked, in ticks
+== Sana bomba yürüten birinin ne kadar ileri takip edildiği, tick
+
+Let it fire or hammer back at someone cornering you with a grenade
+== Seni bombayla köşeye sıkıştırana ateş veya çekiçle karşılık vermesine izin ver
+
+Penalty for a tick spent inside enemy hammer reach
+== Düşman çekiç menzilinde geçirilen bir tick'in cezası
+
+Draw a thin ring at the avoided hammer reach
+== Kaçınılan çekiç menzilinde ince bir halka çiz
+
+Keep the ground you are on when something moves you, not only when you would die
+== Bir şey seni hareket ettirdiğinde durduğun zemini koru, sadece ölürken değil
+
+Resist being moved mid-fight too, not only when idle (0/1)
+== Sadece boştayken değil, savaş sırasında da hareket ettirilmeye karşı koy (0/1)
+
+How hard it pulls you back to where you were shoved off, as a percentage of fly mode's hold
+== İtildiğin yere ne kadar sıkı geri çektiği (uçuş modu tutuşunun yüzdesi)
+
+How long it keeps trying to regain your ground after a shove, in ticks
+== İtildikten sonra zeminini geri almaya ne kadar süre çalıştığı, tick
+
+How much room the way back keeps from freeze, in world units; 0 off
+== Dönüş yolunun dondan ne kadar uzak duracağı, birim; 0 kapalı
+
+How much harder it holds your ground while being pulled or pushed, as a percentage of normal; 100 off
+== Çekilirken veya itilirken zeminini ne kadar daha sıkı tuttuğu (normalin yüzdesi); 100 kapalı
+
+When hooked, steer to the far side of the puller (Elite)
+== Hook'landığında çekenin uzak tarafına yönel (Elite)
+
+How far past the puller to aim, in world units
+== Çekenin ne kadar ötesine nişan alınacağı, birim
+
+How hard it goes for the far side of the puller, as a percentage of fly mode's hold
+== Çekenin uzak tarafına ne kadar sıkı gittiği (uçuş modu tutuşunun yüzdesi)
+
+See incoming grenades, bullets and lasers and dodge them
+== Gelen bombaları, mermileri ve lazerleri görüp kaçın
+
+How far away a shot is kept in the simulation, in world units
+== Bir atışın simülasyonda ne kadar uzağa kadar tutulduğu, birim
+
+Draw where the shells in the air are going and where each goes off
+== Havadaki mermilerin nereye gittiğini ve nerede patlayacağını çiz
+
+How far ahead a shell is drawn, in ticks (50 ticks = 1 second)
+== Bir merminin ne kadar ileri çizildiği, tick (50 tick = 1 saniye)
+
+Let it fire your grenade to save you when moving cannot
+== Hareket etmek yetmediğinde seni kurtarmak için bombanı atmasına izin ver
+
+Let it hammer back at someone on top of you
+== Üstündeki birine çekiçle karşılık vermesine izin ver
+
+Let it switch to a better weapon to save you
+== Seni kurtarmak için daha iyi bir silaha geçmesine izin ver
+
+Last resort: bounce a laser off a wall to unfreeze yourself
+== Son çare: kendini çözmek için lazeri duvardan sektir
+
+Penalty for spending your air jump in a rescue; 0 uses the built-in price
+== Bir kurtuluşta hava zıplamanı harcamanın cezası; 0 yerleşik değeri kullanır
+
+How many ticks of a rescue are followed before re-planning; 0 sends only first ticks
+== Bir kurtuluşun kaç tick'inin yeniden planlamadan önce izlendiği; 0 sadece ilk tick'leri gönderir
+
+Penalty per tick a rescue keeps a key held
+== Bir kurtuluşun bir tuşu basılı tuttuğu her tick için ceza
+
+Penalty for throwing a hook, so walking is preferred where it works
+== Hook atma cezası; yürümenin işe yaradığı yerde yürümeyi öncele
+
+Penalty per tick a rescue keeps holding its own hook
+== Bir kurtuluşun kendi hook'unu tuttuğu her tick için ceza
+
+Penalty for a tick with your sideways motion stopped by a wall
+== Yatay hareketinin bir duvarca durdurulduğu bir tick için ceza
+
+Penalty for ending a rescue with your hook stuck in another tee
+== Bir kurtuluşu hook'un başka bir tee'de takılı biterek geçirmenin cezası
+
+How many top moves get their follow-ups explored when none end safely; 0 off
+== Hiçbiri güvenli bitmediğinde kaç iyi hamlenin devamına bakıldığı; 0 kapalı
+
+How many ticks past a rescue you are coasted to see where its speed leads; 0 off
+== Bir kurtuluşun hızının nereye götürdüğünü görmek için kaç tick süzüldüğün; 0 kapalı
+
+Speed at which pointing into freeze costs full price, in tenths of a unit per tick; 0 always full
+== Dona doğru bakmanın tam ceza aldığı hız, birim/tick'in onda biri; 0 her zaman tam
+
+Draw where a shot would go if fired right now
+== Şu an ateşlense bir atışın nereye gideceğini çiz
+
+Only your own tee
+== Sadece kendi tee'n
+
+Draw the pistol
+== Tabancayı çiz
+
+Draw the shotgun
+== Pompalıyı çiz
+
+Draw the grenade, arc and all
+== Bombayı, yayıyla birlikte çiz
+
+Draw the laser, bounces and all
+== Lazeri, sekmeleriyle birlikte çiz
+
+Opacity of the aim lines
+== Nişan çizgilerinin saydamlığı
+
+How far ahead a thrown shot is drawn, in ticks (50 ticks = 1 second)
+== Atılan bir atışın ne kadar ileri çizildiği, tick (50 tick = 1 saniye)
+
+Only shells you fired
+== Sadece senin attığın mermiler
+
+Draw pistol bullets
+== Tabanca mermilerini çiz
+
+Draw shotgun bullets
+== Pompalı saçmalarını çiz
+
+Draw grenades
+== Bombaları çiz
+
+Opacity of the bullet lines
+== Mermi çizgilerinin saydamlığı
+
+Keep firing while the fire button is held, at the engine's reload rate
+== Ateş tuşu basılıyken motorun yeniden doldurma hızında ateş etmeye devam et
+
+Re-grab the moment your hook comes off, while the button is held
+== Buton basılıyken hook'un çözüldüğü an yeniden tut
+
+Make a new timeout code before each connection (you lose your tee on a drop)
+== Her bağlantıdan önce yeni bir timeout kodu üret (kopunca tee'ni kaybedersin)
+
+How long the hook keeps aiming at a target it lost, in ticks
+== Hook'un kaybettiği hedefe ne kadar süre nişan almaya devam edeceği, tick
+
+Kill yourself the moment you freeze
+== Donduğun an kendini öldür
+
+Kill yourself on deep freeze
+== Derin donunca kendini öldür
+
+Don't show the typing bubble, and keep moving while you type
+== Yazma balonunu gösterme ve yazarken hareket etmeye devam et
+
+Key that toggles Never die (0 = unbound)
+== Asla Ölme'yi açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles Never die for the dummy (0 = unbound)
+== Dummy için Asla Ölme'yi açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles Dodging shots (0 = unbound)
+== Atışlardan Kaçınma'yı açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles Hammer avoidance (0 = unbound)
+== Çekiç Menzilinden Kaçınma'yı açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles Stepping off the edge (0 = unbound)
+== Kenardan Adım Atma'yı açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles the Serial killer (0 = unbound)
+== Seri Katil'i açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles the Serial killer for the dummy (0 = unbound)
+== Dummy için Seri Katil'i açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles the Aimbot (0 = unbound)
+== Aimbot'u açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles Fake aim (0 = unbound)
+== Sahte Nişan'ı açıp kapatan tuş (0 = atanmamış)
+
+Key that toggles Fly mode (0 = unbound)
+== Uçuş Modu'nu açıp kapatan tuş (0 = atanmamış)
+
+Key that flies while held: hold it and move the mouse to fly, release to stop (0 = unbound)
+== Basılıyken uçuran tuş: basılı tutup fareyi oynat, bırakınca durur (0 = atanmamış)
+
+Key that toggles Version spoofing (0 = unbound)
+== Sürüm Sahteleme'yi açıp kapatan tuş (0 = atanmamış)
+
+Pick a target and hunt them down: walk to them, hook in, hammer and grenade
+== Bir hedef seç ve avla: ona yürü, hook at, çekiç ve bombayla işle
+
+Run the serial killer on the tee you are not controlling (enable Never die for it too)
+== Kontrol etmediğin tee'de seri katili çalıştır (onun için de Asla Ölme'yi aç)
+
+Let the serial killer hunt your own other tee (for testing alone)
+== Seri katilin kendi diğer tee'ni avlamasına izin ver (tek başına test için)
+
+How the victim is chosen: 0 nearest the crosshair, 1 nearest you, 2 only a locked target
+== Kurbanın nasıl seçileceği: 0 nişangâha en yakın, 1 sana en yakın, 2 sadece kilitli hedef
+
+Move on to the next victim once the current one is finished
+== Mevcut kurban bitince bir sonrakine geç
+
+How far away a victim may be and still be chased, in world units
+== Bir kurbanın ne kadar uzakta olup hâlâ kovalanabileceği, birim
+
+How far ahead of the victim it aims, in ticks of their speed; 0 aims at them
+== Kurbanın ne kadar önüne nişan alacağı, onların hızının tick'i; 0 üstlerine nişan alır
+
+Use the hook to close the distance, thrown along the clear route
+== Mesafeyi kapatmak için hook kullan, açık rota boyunca at
+
+Use the hammer at point-blank range
+== Yakın mesafede çekiç kullan
+
+Use the grenade, alternating with the hammer up close
+== Bombayı kullan, yakında çekiçle sırayla
+
+Never hammer a frozen player (a hammer unfreezes them); use the grenade instead
+== Donmuş bir oyuncuya asla çekiç atma (çekiç onları çözer); yerine bomba kullan
+
+Give up a target once frozen and stuck in freeze for this many ticks (50 = 1s); 0 never
+== Bir hedefi, donup bu kadar tick donmada kaldıktan sonra bırak (50 = 1s); 0 asla
+
+Stand on the side that throws them toward freeze
+== Onları dona doğru fırlatan tarafta dur
+
+How far from the victim to look for freeze to throw them into, in world units
+== Kurbanı içine atmak için ne kadar uzakta don aranacağı, birim
+
+How far it will carry a frozen player to find lasting freeze, in world units
+== Kalıcı don bulmak için donmuş bir oyuncuyu ne kadar taşıyacağı, birim
+
+How much it prefers hauling them toward freeze over landing hits
+== Vuruş yapmak yerine onları dona sürüklemeyi ne kadar öncelediği
+
+How far around a standing spot it looks for hazards to itself, in world units
+== Bir durma noktası etrafında kendine yönelik tehlikeleri ne kadar arayacağı, birim
+
+How much a standing spot's safety counts against how well it throws them
+== Bir durma noktasının güvenliğinin, onları ne kadar iyi fırlattığına karşı ağırlığı
+
+How much it wants to be right on top of them
+== Tam üstlerinde olmayı ne kadar istediği
+
+How much it weighs what the target could do to a spot before standing there
+== Bir noktada durmadan önce hedefin oraya ne yapabileceğini ne kadar tarttığı
+
+How far a target must be from a spot to be able to reach it, in world units
+== Bir hedefin bir noktaya ulaşabilmesi için ne kadar uzakta olması gerektiği, birim
+
+Never pick someone on your friends list
+== Arkadaş listendeki birini asla seçme
+
+How many ticks between route recalculations
+== Rota yeniden hesaplamaları arasındaki tick sayısı
+
+Show the sign-in screen and block everything until an account is logged in
+== Giriş ekranını göster ve bir hesap girene kadar her şeyi engelle
+
+Base URL of the licence server; must start with https://
+== Lisans sunucusunun temel URL'si; https:// ile başlamalı
+
+Remember the sign-in; stored encrypted and tied to this install
+== Girişi hatırla; şifreli saklanır ve bu kuruluma bağlıdır
+
+The encrypted saved sign-in; not meant to be edited by hand
+== Şifreli kayıtlı giriş; elle düzenlenmek için değildir
+
+Write a report of how a fight ended to null_autopsy.txt: 0 off, 1 deaths, 2 also kills
+== Bir savaşın nasıl bittiğine dair raporu null_autopsy.txt'ye yaz: 0 kapalı, 1 ölümler, 2 öldürmeler de
+
+Whisper a short nullclient.fun promo to a random player now and then
+== Ara sıra rastgele bir oyuncuya kısa bir nullclient.fun tanıtımı fısılda
+
+Ring the victim: solid while locked, faint while taking whoever is nearest
+== Kurbanı halkayla göster: kilitliyken belirgin, en yakını alırken soluk
+
+Point the aim at a target for you; stands down whenever god mode steers. Your crosshair never moves
+== Senin için bir hedefe nişan al; god mode yönlendirdiğinde devreden çıkar. Nişangâhın hiç oynamaz
+
+Aim the hook (separate from the weapons)
+== Hook'a nişan al (silahlardan ayrı)
+
+Aim the hammer
+== Çekiçle nişan al
+
+Aim the pistol
+== Tabancayla nişan al
+
+Aim the shotgun
+== Pompalıyla nişan al
+
+Aim the grenade
+== Bombayla nişan al
+
+Aim the laser
+== Lazerle nişan al
+
+How wide the field of view is around your aim, in degrees; 360 is a full circle
+== Nişanın etrafındaki görüş açısının genişliği, derece; 360 tam dairedir
+
+How far the aim reaches along your facing, in world units
+== Nişanın baktığın yön boyunca ne kadar uzağa ulaştığı, birim
+
+Field of view for the hook, in degrees
+== Hook için görüş açısı, derece
+
+Field of view for the hammer, in degrees
+== Çekiç için görüş açısı, derece
+
+Field of view for the pistol, in degrees
+== Tabanca için görüş açısı, derece
+
+Field of view for the shotgun, in degrees
+== Pompalı için görüş açısı, derece
+
+Field of view for the grenade, in degrees
+== Bomba için görüş açısı, derece
+
+Field of view for the laser, in degrees
+== Lazer için görüş açısı, derece
+
+Range for the hook, in world units
+== Hook menzili, birim
+
+Range for the hammer, in world units
+== Çekiç menzili, birim
+
+Range for the pistol, in world units
+== Tabanca menzili, birim
+
+Range for the shotgun, in world units
+== Pompalı menzili, birim
+
+Range for the grenade, in world units
+== Bomba menzili, birim
+
+Range for the laser, in world units
+== Lazer menzili, birim
+
+Which weapon the per-weapon aim settings edit
+== Silah-başına nişan ayarlarının hangi silahı düzenlediği
+
+Aim the pistol for maximum knockback up close
+== Yakında maksimum geri tepme için tabancayla nişan al
+
+Aim the shotgun for maximum knockback up close
+== Yakında maksimum geri tepme için pompalıyla nişan al
+
+Aim the grenade for maximum knockback up close
+== Yakında maksimum geri tepme için bombayla nişan al
+
+Aim the laser for maximum knockback up close
+== Yakında maksimum geri tepme için lazerle nişan al
+
+How close a target must be for the max-knockback aim, in world units
+== Maksimum geri tepme nişanı için hedefin ne kadar yakın olması gerektiği, birim
+
+Who the hook picks: 0 nearest the crosshair, 1 nearest you
+== Hook kimi seçer: 0 nişangâha en yakın, 1 sana en yakın
+
+Who the hammer picks: 0 nearest the crosshair, 1 nearest you
+== Çekiç kimi seçer: 0 nişangâha en yakın, 1 sana en yakın
+
+Who the pistol picks: 0 nearest the crosshair, 1 nearest you
+== Tabanca kimi seçer: 0 nişangâha en yakın, 1 sana en yakın
+
+Who the shotgun picks: 0 nearest the crosshair, 1 nearest you
+== Pompalı kimi seçer: 0 nişangâha en yakın, 1 sana en yakın
+
+Who the grenade picks: 0 nearest the crosshair, 1 nearest you
+== Bomba kimi seçer: 0 nişangâha en yakın, 1 sana en yakın
+
+Who the laser picks: 0 nearest the crosshair, 1 nearest you
+== Lazer kimi seçer: 0 nişangâha en yakın, 1 sana en yakın
+
+The hook's wedge: 0 off, 1 always, 2 only while hooking
+== Hook konisi: 0 kapalı, 1 her zaman, 2 sadece hook atarken
+
+The hammer's wedge: 0 off, 1 always, 2 only in hand
+== Çekiç konisi: 0 kapalı, 1 her zaman, 2 sadece eldeyken
+
+The pistol's wedge: 0 off, 1 always, 2 only in hand
+== Tabanca konisi: 0 kapalı, 1 her zaman, 2 sadece eldeyken
+
+The shotgun's wedge: 0 off, 1 always, 2 only in hand
+== Pompalı konisi: 0 kapalı, 1 her zaman, 2 sadece eldeyken
+
+The grenade's wedge: 0 off, 1 always, 2 only in hand
+== Bomba konisi: 0 kapalı, 1 her zaman, 2 sadece eldeyken
+
+The laser's wedge: 0 off, 1 always, 2 only in hand
+== Lazer konisi: 0 kapalı, 1 her zaman, 2 sadece eldeyken
+
+Opacity of the hook's wedge
+== Hook konisinin saydamlığı
+
+Opacity of the hammer's wedge
+== Çekiç konisinin saydamlığı
+
+Opacity of the pistol's wedge
+== Tabanca konisinin saydamlığı
+
+Opacity of the shotgun's wedge
+== Pompalı konisinin saydamlığı
+
+Opacity of the grenade's wedge
+== Bomba konisinin saydamlığı
+
+Opacity of the laser's wedge
+== Lazer konisinin saydamlığı
+
+Ignore anyone behind a wall
+== Duvar ardındaki herkesi yok say
+
+Draw the FOV wedge and mark whoever is picked
+== FOV konisini çiz ve seçileni işaretle
+
+Who wins when several are in range: 0 nearest the crosshair, 1 simply nearest
+== Menzilde birden fazla varsa kim kazanır: 0 nişangâha en yakın, 1 en yakın
+
+Let each weapon reach as far as it really does, not one shared range
+== Her silahın tek ortak menzil yerine gerçek menziline ulaşmasına izin ver
+
+Lob a grenade over a wall when the flat shot is blocked
+== Düz atış engellendiğinde bombayı duvar aşırı at
+
+Aim where the target will be, not where they are, for weapons with flight time
+== Uçuş süresi olan silahlar için hedefin olacağı yere nişan al, olduğu yere değil
+
+Stay on your current target instead of flicking to whoever is momentarily best
+== Anlık en iyiye atlamak yerine mevcut hedefinde kal
+
+How much better a rival must be to steal the aim, as a percent
+== Nişanı çalması için bir rakibin ne kadar daha iyi olması gerektiği, yüzde
+
+Aim a laser off a wall to reach someone behind it
+== Arkasındakine ulaşmak için lazeri duvardan sektirerek nişan al
+
+How many aim angles to try when searching for a wall bounce
+== Duvar sekmesi ararken kaç nişan açısının deneneceği
+
+Send a different DDNet version than this build's
+== Bu yapınınkinden farklı bir DDNet sürümü gönder
+
+The name sent with it; empty removes the build hash (the real tell)
+== Onunla gönderilen ad; boş bırakmak yapı özetini kaldırır (asıl belirti)
+
+The version number sent; a DDNet server gates features on it
+== Gönderilen sürüm numarası; DDNet sunucusu özellikleri buna göre açar
+
+Send a different aim than the one you use; stands down on ticks a hook or shot goes out. Your crosshair never moves
+== Kullandığından farklı bir nişan gönder; hook veya atış çıkan tick'lerde devreden çıkar. Nişangâhın hiç oynamaz
+
+What the sent aim does: Mouse your real aim, Robot only when real, Spin, Random, Reverse, Nearest
+== Gönderilen nişanın ne yaptığı: Fare gerçek nişanın, Robot sadece gerçekken, Dönme, Rastgele, Ters, En yakın
+
+How fast the turning modes turn, in degrees per second (per tick, not per frame)
+== Dönme modlarının ne kadar hızlı döndüğü, derece/saniye (frame değil tick başına)
+
+Send a packet whenever the fake aim moves (off by default)
+== Sahte nişan her hareket ettiğinde paket gönder (varsayılan kapalı)
+
+Render your own tee from the aim you send, so it looks as others see it
+== Kendi tee'ni gönderdiğin nişandan çiz, böylece başkalarının gördüğü gibi görünür
+
+Hold the tee on a marker you steer with WASD or by dragging with the left mouse
+== Tee'yi WASD ile veya sol fareyle sürükleyerek yönettiğin bir işaret üzerinde tut
+
+How fast WASD moves the marker, in world units per second
+== WASD'nin işareti ne kadar hızlı taşıdığı, birim/saniye
+
+How many ticks ahead each candidate move is simulated
+== Her aday hamlenin kaç tick ileri simüle edildiği
+
+How finely surroundings are scanned for surfaces to hold on to
+== Çevrenin tutunulacak yüzeyler için ne kadar ince tarandığı
+
+Report how long planning takes and how many ticks it simulates, to the console
+== Planlamanın ne kadar sürdüğünü ve kaç tick simüle ettiğini konsola bildir
+
+Ignore entities beyond this range; 0 leaves only your tee and the map, in world units
+== Bu menzilin ötesindeki varlıkları yok say; 0 sadece tee'ni ve haritayı bırakır, birim
+
+Colour of the fly mode marker
+== Uçuş modu işaretinin rengi
+
+Route around walls when the marker cannot be reached in a straight line
+== İşarete düz çizgide ulaşılamayınca duvarların etrafından rota bul
+
+Cap on tiles the route search may examine before giving up
+== Rota aramasının vazgeçmeden inceleyebileceği karo üst sınırı
+
+Draw the route on screen
+== Rotayı ekranda çiz
+
+Ticks to keep simulating past a move, rejecting it if nothing survives (off by default)
+== Bir hamlenin ötesinde simülasyona devam edilecek tick (hiçbiri hayatta kalmazsa reddet; varsayılan kapalı)
+
+Path colour close to the tee
+== Tee'ye yakın yol rengi
+
+Path colour at the far end
+== Uzak uçtaki yol rengi
+
+Path colour while the tee is frozen
+== Tee donmuşken yol rengi
+
+Colour of the kill marker
+== Öldürme işaretinin rengi
+
+Ring around the tee
+== Tee'nin etrafındaki halka
+
+A ring around your tee while god mode is acting. Turn it off for a cleaner view.
+== God mode iş yaparken tee'nin etrafında bir halka. Daha temiz bir görünüm için kapat.
+
+Show the ring while it acts
+== İş yaparken halkayı göster
+
+React even earlier at very high speed
+== Çok yüksek hızda daha da erken tepki ver
+
+Check your own grenade before firing, within
+== Ateşlemeden önce kendi el bombanı şu kadar kontrol et
+
+Follow a rescue before re-planning for
+== Yeniden planlamadan önce kurtarmayı şu kadar takip et
+
+Last resort: bounce a laser off a wall to unfreeze
+== Son çare: buzu çözmek için duvara lazer sektir
+
+Route search effort (tiles)
+== Rota arama eforu (kare)
+
+Report planning time to the console
+== Planlama süresini konsola bildir
+
+Null backdrop behind the menus
+== Menülerin arkasında Null arka planı
+
+Your client is out of date — update at nullclient.fun
+== İstemcin güncel değil — nullclient.fun'dan güncelle
+
+A new version (%s) is available — nullclient.fun
+== Yeni bir sürüm (%s) mevcut — nullclient.fun
+
+Auto hammer
+== Otomatik çekiç
+
+With a hammer in hand, swing at whoever comes into its reach.
+== Elinde çekiç varken, menzile giren herkese vurur.
+
+Bind a hold key under Binds to swing only while it is held; the key keeps its own job (hold mouse1 and it both fires and hammers). With no key bound it swings whenever a hammer is in hand.
+== Binds'ten bir basılı-tut tuşu ata, sadece basılı tuttukça vurur; tuş kendi görevini korur (mouse1'i tut, hem ateş eder hem çekiçler). Tuş atanmazsa elinde çekiç oldukça vurur.
+
+Quick stop
+== Hızlı duruş
+
+Let go of the movement keys and stop dead instead of sliding.
+== Hareket tuşlarını bırak ve kaymak yerine anında dur.
+
+Only on the ground, never in the air
+== Sadece yerdeyken, havada asla
+
+Auto hammer (hold)
+== Otomatik çekiç (basılı tut)
+
+Aimbot hook
+== Aimbot kancası
+
+Touch
+== Temas
+
+Near
+== Yakın
+
+Max
+== Maks
+
+Hold key
+== Basılı tut tuşu
+
+With no key bound it swings whenever a hammer is in hand. The key keeps its own job - hold mouse1 and it both fires and hammers.
+== Tuş atanmazsa elinde çekiç oldukça vurur. Tuş kendi görevini korur - mouse1'i basılı tut, hem ateş eder hem çekiçler.
+
+%s settings
+== %s ayarları
+
+Aim this weapon
+== Bu silahı nişanla
+
+Reach out to
+== Menzili
+
+On-screen range ring
+== Ekrandaki menzil halkası
+
+Ring opacity
+== Halka opaklığı
+
+Shared by all weapons
+== Tüm silahlarda ortak
+
+Fly
+== Uçuş
+
+Avoid hammers
+== Çekiçten kaçın
+
+Stays out of people's hammer range.
+== İnsanların hammer alanından kaçınır.
+
+Stops someone from moving you against your will.
+== Birisi seni hareket ettirmeye çalıştığında buna engel olur.
+
+When hooked, moves you above or below the puller so they can't fling you.
+== Hooklandığında seni çekenin altına veya üstüne alır, böylece seni fırlatamaz.
+
+Calculation depth
+== Hesaplama derinliği
+
+The base variables behind every calculation. Raising these can cause serious FPS drops.
+== Yapılan tüm hesaplamaların temel değişkenleridir. Bu ayarları arttırmak ciddi fps düşüşlerine yol açabilir.
+
+Shows what Avoid Freeze and the aimbot are calculating and thinking, live. For developers.
+== Avoid Freeze ve Aimbotun hesaplamalarını ve anlık olarak ne düşündüğünü gösterir (Geliştiriciler için).
+
+Writes a very detailed report of your deaths and saves it. For developers.
+== Ölümlerin çok detaylı raporunu çıkarır ve kaydeder. Geliştiriciler için.
+
+Switch back to your weapon afterwards
+== Sonrasında asıl silahına geri dön
+
+
+Clear
+== Temizle
+
+Record
+== Kaydet
+
+Stop
+== Durdur
+
+Stop recording
+== Kaydı durdur
+
+Open editor
+== Editörü aç
+
+Close editor
+== Editörü kapat
+
+Files
+== Dosyalar
+
+Keys
+== Tuşlar
+
+Record & play
+== Kaydet ve oynat
+
+Playback
+== Oynatma
+
+Lines · what to draw
+== Çizgiler · ne çizilsin
+
+Timing · how it moves
+== Zamanlama · nasıl hareket eder
+
+Editor keys
+== Editör tuşları
+
+More keys
+== Diğer tuşlar
+
+Fake aim while a TAS plays
+== TAS oynarken sahte nişan
+
+Loop when it finishes
+== Bitince başa sar
+
+Restart if the tee freezes
+== Donarsa baştan başlat
+
+Send /kill after a run
+== Bitince /kill gönder
+
+Route on the map
+== Haritada rota
+
+Look-ahead (drift + fire)
+== İleri görüş (savrulma + ateş)
+
+Hook preview
+== Hook önizleme
+
+Weapon laser (always on)
+== Silah lazeri (hep açık)
+
+Predict fire in the look-ahead
+== İleri görüşte ateşi öngör
+
+Orange ring at the run's end
+== Rotanın sonundaki turuncu halka
+
+Coast
+== Savrulma
+
+Reach
+== Menzil
+
+Rewind
+== Geri sarma
+
+Auto-rewind on freeze
+== Donunca otomatik geri sar
+
+Give the sandbox all weapons
+== Sandbox'a tüm silahları ver
+
+Saved runs (%d)
+== Kayıtlı run'lar (%d)
+
+The working run autosaves on its own every few seconds. Give it a name and Save to keep a copy; the list shows each run's length and the weapons it uses.
+== Çalışılan run kendiliğinden birkaç saniyede bir otomatik kaydedilir. Bir kopya saklamak için isim verip Kaydet'e bas; liste her run'ın süresini ve kullandığı silahları gösterir.
+
+Control menu
+== Kontrol menüsü
+
+Keep flowing (hold)
+== Zamanı akıt (basılı tut)
+
+Seek back
+== Geri sar
+
+Seek forward
+== İleri sar
+
+Weapon laser (hold)
+== Silah lazeri (basılı tut)
+
+Speed up
+== Hızlan
+
+Speed down
+== Yavaşla
+
+Boost aim assist
+== Boost nişan yardımı
+
+Play / stop (on server)
+== Oynat / durdur (sunucuda)
+
+tool-assisted speedrun recorder
+== araç-destekli hızlı geçiş (TAS) kaydedici
+
+recording · %d frames
+== kaydediliyor · %d kare
+
+armed · walk to the green start
+== hazır · yeşil başlangıca yürü
+
+editing · tick %d / %d
+== düzenleniyor · tick %d / %d
+
+playing · %d / %d
+== oynatılıyor · %d / %d
+
+paused · %d / %d
+== duraklatıldı · %d / %d
+
+ready · %d frames
+== hazır · %d kare
+
+empty
+== boş
+
+
+Draw the recorded route and its start on the map
+== Kaydedilen rotayı ve başlangıcını haritada çizer
+
+Editor: draw the orange ring where the run ends (off by default)
+== Editör: run'ın bittiği yere turuncu halka çizer (varsayılan kapalı)
+
+Loop a playback back to the start when it finishes
+== Oynatma bitince baştan başa sarar
+
+Restart the run if the tee freezes during playback
+== Oynatma sırasında karakter donarsa run'ı baştan başlatır
+
+Send /kill after a playback finishes
+== Oynatma bitince /kill gönderir
+
+How many ticks a second the editor advances while a step key is held
+== Bir adım tuşu basılıyken editörün saniyede kaç tick ilerleyeceği
+
+How many ticks the editor keeps time flowing after you stop steering, before it freezes
+== Yönlendirmeyi bıraktıktan sonra editörün donmadan önce kaç tick zaman akıtacağı
+
+Editor: when the tee slides into freeze, jump back so you can retry the move
+== Editör: karakter donmaya kayınca hamleyi yeniden denemen için geri atlar
+
+Editor: how many ticks to jump back when the auto-rewind on freeze fires
+== Editör: donunca otomatik geri sarma tetiklenince kaç tick geri atlanacağı
+
+Editor: draw the look-ahead line (where the current input carries the tee, plus each shot's flight)
+== Editör: ileri görüş çizgisini çizer (mevcut girdinin karakteri götürdüğü yer, ayrıca her atışın uçuşu)
+
+Editor: give the sandbox tee every weapon with endless ammo (for building weapon runs)
+== Editör: sandbox karakterine sonsuz mermili tüm silahları verir (silah run'ları kurmak için)
+
+Editor: the look-ahead assumes you keep firing the held weapon, so its knockback shows in the path
+== Editör: ileri görüş silahı sürekli ateşlediğini varsayar, böylece geri tepmesi yolda görünür
+
+Editor: show where a hook thrown along your aim would grab, and the swing it pulls you into
+== Editör: nişanına göre atılan hook'un nereye tutunacağını ve seni hangi salınıma çekeceğini gösterir
+
+Editor: always draw the held weapon's aim line (otherwise it shows only while you hold S)
+== Editör: elindeki silahın nişan çizgisini hep çizer (aksi halde yalnızca S basılıyken görünür)
+
+Editor: how far ahead (in ticks) the drift/hook/fire look-ahead paths are drawn
+== Editör: savrulma/hook/ateş ileri görüş yollarının kaç tick ileriye çizileceği
+
+finish %.2fs
+== bitiş %.2fs
+
+With a grenade in hand, answer whoever HAMMERS you - throw a shell dead on them for maximum knockback
+== Elinde bomba varken sana HAMMER vurana karşılık ver - tam üstüne mermi atarak maksimum geri tepme uygula
+
+How many ticks after the hammer hit to throw the grenade (0 = at once)
+== Hammer vuruşundan kaç tick sonra bombayı atacağı (0 = hemen)
+
+How near the hammerer must be (in tiles) to count and be answered
+== Vuranın sayılıp karşılık görmesi için ne kadar yakın olması gerektiği (tile cinsinden)
+
+How hard a knock counts as a hammer hit (velocity jump); lower is more sensitive
+== Bir darbenin hammer vuruşu sayılması için ne kadar sert olması gerektiği (hız sıçraması); düşük = daha hassas
+
+While a hammer is in hand, swing it at whoever comes into its reach
+== Elinde hammer varken menziline gireni sallar
+
+How close a target must be to trigger the swing: 0 touch (true hit range), 1 near, 2 max
+== Sallamanın tetiklenmesi için hedefin ne kadar yakın olması gerektiği: 0 temas (gerçek vuruş menzili), 1 yakın, 2 maksimum
+
+Key held to auto-grenade; the key keeps its own bind (0 = unbound, always on)
+== Auto-grenade için basılı tutulan tuş; tuş kendi bind'ini korur (0 = atanmamış, her zaman açık)
+
+Key held to auto-hammer; the key keeps its own bind (0 = unbound, always on)
+== Auto-hammer için basılı tutulan tuş; tuş kendi bind'ini korur (0 = atanmamış, her zaman açık)
+
+After an auto-weapon switch, switch back to the weapon you were holding
+== Otomatik silah değişiminden sonra elindeki silaha geri döner
+
+Show a small panel of which Null features are active while you play
+== Oynarken hangi Null özelliklerinin açık olduğunu gösteren küçük bir panel gösterir
+
+Where the status panel sits: 0 top-left, 1 top-right, 2 bottom-left, 3 bottom-right, 4 middle-left, 5 middle-right
+== Durum panelinin konumu: 0 sol üst, 1 sağ üst, 2 sol alt, 3 sağ alt, 4 sol orta, 5 sağ orta
+
+Panel mode: 0 lists only the features that are on, adding and removing them as you toggle; 1 lists every feature with an on/off mark
+== Panel modu: 0 yalnızca açık olan özellikleri listeler, açıp kapattıkça ekler/çıkarır; 1 her özelliği açık/kapalı işaretiyle listeler
+
+Size of the status panel, in percent
+== Durum panelinin boyutu (yüzde)
+
+Kill your horizontal momentum the instant you let go of the movement keys
+== Hareket tuşlarını bıraktığın anda yatay momentumunu keser
+
+Only stop while on the ground, never in the air
+== Yalnızca yerdeyken durur, havadayken asla
+
+How the victim is chosen: 0 nearest the crosshair, 1 nearest you, 2 nearest on the war list, 3 nearest on the attack list
+== Kurbanın nasıl seçileceği: 0 nişangâha en yakın, 1 sana en yakın, 2 war listesindeki en yakın, 3 saldırı listesindeki en yakın
+
+How the dummy's victim is chosen: 0 nearest it, 1 nearest on the war list, 2 nearest on the attack list, 3 the same target as your main serial killer
+== Dummy'nin kurbanının nasıl seçileceği: 0 ona en yakın, 1 war listesindeki en yakın, 2 saldırı listesindeki en yakın, 3 ana serial killer'ınla aynı hedef
+
+Key held to balance-bot; drives a/d to line your X up with the nearest player (the key keeps its own bind)
+== Balance-bot için basılı tutulan tuş; a/d ile X konumunu en yakın oyuncuyla hizalar (tuş kendi bind'ini korur)
+
+Ping compensation (experimental): lead every target by up to this many ticks, scaled to your live ping, so aim and hooks connect through latency (0 = off)
+== Ping telafisi (deneysel): her hedefi, canlı pingine göre ölçeklenerek en fazla bu kadar tick önden alır; böylece nişan ve hook gecikmeye rağmen tutar (0 = kapalı)
+
+Balance bot (hold)
+== Balance bot (basılı tut)
+
+Ping compensation (ticks)
+== Ping telafisi (tick)
+
+Dummy laser auto unfreeze
+== Dummy lazerle otomatik çözülme
+
+Your dummy fires its laser to unfreeze you, including wall bounces.
+== Dummy, donduğunda seni lazerle çözer; duvarlardan sektirmeyi de hesaplar.
+
+Requires a laser dummy. Waits for you to leave freeze unless you are grounded.
+== Lazerli dummy gerekir. Zemindeysen ateş eder; havadaysan freeze dışına çıkmanı bekler.
+
+# Null v4 tooltip descriptions
+
+How far ahead the hook release looks; 0 uses the full survival horizon. Lower it (e.g. 20) to let the hook carry you closer to freeze before it is cut - less early cutting and oscillation, at the risk of cutting too late if set too low
+== Hook kesiminin bakış süresi; 0 tam koruma süresini kullanır. Düşürmek hook ile freeze’e yaklaşmana izin verir; erken kesimi azaltır, çok düşük değer geç kesim riski taşır.
+
+Also refuse a step into a spot beside freeze that no move (stand/turn/jump/hook) can escape - only ever where standing still is safe; 0 off
+== Hiçbir durma, dönme, zıplama veya hook hareketiyle çıkılamayan freeze yanındaki konumlara girişi de önler; yalnız durmak güvenliyken uygulanır. 0 kapalı.
+
+Treat contact range around anyone holding a rocket as ground to avoid
+== Roket tutan kişilerin yakınındaki temas alanından uzak durur.
+
+Who counts as a threat: 0 only whoever is hooking you, 1 anyone holding a rocket
+== Tehdit seçimi: 0 yalnız seni hooklayan roketli kişi, 1 roket tutan herkes.
+
+How far ahead your input is checked for walking into that range, in ticks
+== Bu alana giriş için hareketinin kaç tick ileriye kontrol edileceği.
+
+Penalty for a tick spent inside a rocket holder's reach
+== Roket tutan kişinin menzilinde geçirilen her tick’in maliyeti.
+
+Draw a thin ring at the avoided rocket reach
+== Kaçınılan roket menzilini ince bir halka ile gösterir.
+
+How much to swing around the puller like a pendulum on the way in, instead of cutting straight (0 = straight, as before)
+== Hooklayan kişiye düz gitmek yerine çevresinde sarkaç gibi dönme miktarı; 0 eski düz hareket.
+
+When an enemy hooks you, throw your own hook at the nearest wall opposite them and hold, so they cannot reel you in (Survival)
+== Bir düşman seni hookladığında ters yöndeki en yakın duvara hook atıp tutarak çekilmeni engeller.
+
+Use the dummy's laser to unfreeze the controlled tee, including wall bounces
+== Dummy’nin lazeriyle kontrol edilen karakteri çözer; duvar sekmelerini de hesaplar.
+
+How many ticks to hold your anchor hook after being hooked before releasing it
+== Anchor hook’un bırakılmadan önce kaç tick tutulacağı.
+
+Instead of one anchor per grab, keep re-throwing the anchor in an endless brace/release cycle while they hold you
+== Her tutuşta tek anchor yerine, düşman tutarken bırakıp yeniden atma döngüsünü sürdürür.
+
+Hold the shell when its own blast would knock you into freeze or death - never trade your own life for the shot
+== Kendi patlaması seni freeze’e veya ölüme itiyorsa roket atışını bekletir.
+
+With a hammer in hand, instantly swing back at whoever hammers you
+== Elinde çekiç varken sana çekiç vuran kişiye anında karşılık verir.
+
+While hooking a person, briefly drop and instantly re-grab the hook at short random intervals to scramble an enemy bot's calculations (only when a re-grab is possible)
+== Bir kişiyi hooklarken, tekrar tutmak mümkünse kısa rastgele aralıklarla bırakıp yeniden tutar; rakip botun hesabını şaşırtır.
+
+Gap between flicks: 0 slow, 1 medium, 2 fast; each flick's gap is randomised within the mode
+== Bırakma aralığı: 0 yavaş, 1 orta, 2 hızlı. Her aralık seçilen mod içinde rastgeledir.
+
+After a hook, twitch left and right in the air like a moonwalk to scramble an enemy bot's hook/rocket prediction
+== Hook sonrasında havada sağa sola hareket ederek rakip botun hook ve roket tahminini şaşırtır.
+
+When to juke: 0 after a hook lets go, 1 while being hooked, 2 both (while hooked yields to Hook counter)
+== Juke zamanı: 0 hook bırakılınca, 1 hooklanırken, 2 ikisi. Hooklanırken Hook counter önceliklidir.
+
+How long the after-hook juke lasts, in ticks
+== Hook sonrası juke hareketinin tick cinsinden süresi.
+
+While you hook a person, glue yourself to a chosen side of them - the offensive twin of Hook counter
+== Bir kişiyi hooklarken seçilen tarafına yanaşıp konumunu korur; Hook counter’ın saldırı karşılığıdır.
+
+Allow clinging to the top of whoever you hook
+== Hooklanan kişinin üstüne yerleşmeye izin verir.
+
+Allow clinging to the bottom of whoever you hook
+== Hooklanan kişinin altına yerleşmeye izin verir.
+
+Allow clinging to the left of whoever you hook
+== Hooklanan kişinin soluna yerleşmeye izin verir.
+
+Allow clinging to the right of whoever you hook
+== Hooklanan kişinin sağına yerleşmeye izin verir.
+
+Key held to throw an aimbot-aimed hook; the key keeps its own bind (0 = unbound)
+== Aimbot nişanlı hook atmak için basılı tutulan tuş; mevcut işlevini de korur. 0 atanmamış.
+
+How much it prefers to stand ABOVE the target in a fight (a mild nudge; the freeze-direction terms still outrank it, so it only decides on neutral ground); 0 off
+== Dövüşte hedefin üstünde durma tercihi. Freeze yönü önceliklidir; bu tercih yalnız eşit durumlarda etkiler. 0 kapalı.
+
+Compare short safe movement rollouts while crossing obstacles; 0 disables the extra terrain simulation
+== Engelleri aşarken kısa güvenli hareket simülasyonlarını karşılaştırır; 0 ek arazi simülasyonunu kapatır.
+
+Show the TAS-Beta tab and enable the recorder
+== TAS-Beta sekmesini gösterir ve kaydediciyi açar.
+
+Editor key: open/close the control menu (default LCTRL)
+== Editör: kontrol menüsünü açıp kapatan tuş; varsayılan sol Ctrl.
+
+Editor key: hold to keep time flowing (default TAB)
+== Editör: zamanı ilerletmek için basılı tutulan tuş; varsayılan Tab.
+
+Editor key: seek one tick back (default LEFT)
+== Editör: bir tick geri gitme tuşu; varsayılan sol ok.
+
+Editor key: seek one tick forward (default RIGHT)
+== Editör: bir tick ileri gitme tuşu; varsayılan sağ ok.
+
+Editor key: editor speed up (default UP)
+== Editör: hızı artırma tuşu; varsayılan yukarı ok.
+
+Editor key: editor speed down (default DOWN)
+== Editör: hızı azaltma tuşu; varsayılan aşağı ok.
+
+Editor key: hold for the boost aim assist (default B)
+== Editör: boost nişan yardımı için basılı tutulan tuş; varsayılan B.
+
+Editor key: hold to show the weapon laser (default S)
+== Editör: silah lazerini göstermek için basılı tutulan tuş; varsayılan S.
+
+Key that plays or stops the loaded TAS (0 = unbound)
+== Yüklenen TAS’ı oynatan veya durduran tuş; 0 atanmamış.
+
+Key that toggles Counter hammer (0 = unbound)
+== Counter hammer açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Hook flicker (0 = unbound)
+== Hook flicker açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Juke (0 = unbound)
+== Juke açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Hook cling (0 = unbound)
+== Hook cling açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Anchor hook (0 = unbound)
+== Anchor hook açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Quick stop (0 = unbound)
+== Quick stop açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Auto hammer (0 = unbound)
+== Auto hammer açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Auto grenade (0 = unbound)
+== Auto grenade açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Avoid rockets (0 = unbound)
+== Avoid rockets açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Dummy laser auto unfreeze (0 = unbound)
+== Dummy laser auto unfreeze açma/kapatma tuşu; 0 atanmamış.
+
+Key that toggles Hook counter (0 = unbound)
+== Hook counter açma/kapatma tuşu; 0 atanmamış.
+
+Your subscription expires in %d minutes.
+== Aboneliğin %d dakika sonra sona erecek.
+
+Subscription ended. Sign in again to continue.
+== Aboneliğin sona erdi. Devam etmek için yeniden giriş yap.
+
+session expired, sign in again
+== Oturumun sona erdi. Yeniden giriş yap.
+
+session ended, sign in again
+== Oturum sonlandırıldı. Yeniden giriş yap.
+
+I made this client because I was bored, and I am not proud of it. Please do not get in the way of people trying to play the game. You know who to use it against.
+== Clienti canım sıkıldığı için yaptım ve bununla övünmüyorum. Lütfen oyunu oynamaya çalışan kişilere engel olmayın. Siz kimlere karşı kullanacağınızı biliyorsunuz.
+
+Website
+== Web sitesi
+
+Send TClient identity
+== Sunucuya TClient kimliği gönder
+
+Send a TClient identity message. Reconnect after changing. Checksum challenges are not supported.
+== TClient kimlik mesajı gönderir. Değişiklikten sonra yeniden bağlanın. Checksum istekleri desteklenmez.
+
+Detect listed player names. Names can be impersonated; this does not verify moderator status.
+== Listedeki oyuncu adlarını algılar. İsimler taklit edilebilir; moderatör yetkisini doğrulamaz.
+
+Show MOD DETECTED
+== MOD DETECTED uyarısını göster
+
+Temporarily disable Avoid
+== Avoid’i geçici kapat
+
+Detect players whose exact names match the supplied moderator list
+== Verilen moderatör listesiyle adı tam eşleşen oyuncuları algılar
+
+Show MOD DETECTED in the upper left while a listed player is present
+== Listedeki biri sunucudayken sol üstte MOD DETECTED gösterir
+
+Temporarily suspend main and dummy Avoid while a listed player is present; keep saved settings
+== Listedeki biri sunucudayken ana ve dummy Avoid geçici durur; kayıtlı ayarlar korunur
+
+Enter your account name.
+== Hesap adını gir.
+
+Account or password is incorrect. Check both on nullclient.fun.
+== Hesap adı veya parola yanlış. İkisini nullclient.fun üzerinden kontrol et.
+
+Account access was refused. Contact support on Discord.
+== Hesap erişimi reddedildi. Discord üzerinden desteğe başvur.
+
+No server response. Check your connection, then retry.
+== Sunucudan yanıt alınamadı. Bağlantını kontrol edip yeniden dene.
+
+Login request was invalid. Restart the client and retry.
+== Giriş isteği geçersiz. Clienti yeniden başlatıp dene.
+
+Login service was not found. Use the official client or contact support.
+== Giriş servisi bulunamadı. Orijinal clienti kullan veya desteğe başvur.
+
+Too many login attempts. Wait before trying again.
+== Çok fazla giriş denemesi. Bir süre bekleyip yeniden dene.
+
+Login service is temporarily unavailable. Retry later.
+== Giriş servisi geçici olarak kullanılamıyor. Daha sonra dene.
+
+The server returned an unreadable answer. Retry or contact support.
+== Sunucu yanıtı okunamadı. Yeniden dene veya desteğe başvur.
+
+This build is no longer accepted. Download an available version from nullclient.fun.
+== Bu sürüm artık kabul edilmiyor. nullclient.fun üzerinden erişebildiğin sürümü indir.
+
+This build requires Elite access for its version. Check activation and available downloads on the website.
+== Bu sürüm için Elite erişimi gerekiyor. Siteden aktivasyonu ve erişebildiğin indirmeleri kontrol et.
+
+This build requires Plus access for its version. Check activation and available downloads on the website.
+== Bu sürüm için Plus erişimi gerekiyor. Siteden aktivasyonu ve erişebildiğin indirmeleri kontrol et.
+
+Subscription access ended. Check your plan on the website, then sign in again.
+== Abonelik erişimi sona erdi. Siteden planını kontrol edip yeniden giriş yap.
+
+The signed login response did not verify. Retry with the official client; contact support if it persists.
+== İmzalı giriş yanıtı doğrulanamadı. Orijinal clientle tekrar dene; sürerse desteğe başvur.
+
+The server response lacks its security signature. Contact support.
+== Sunucu yanıtında güvenlik imzası eksik. Desteğe başvur.
+
+Account permissions could not be decoded. Retry; contact support if it persists.
+== Hesap yetkileri çözümlenemedi. Tekrar dene; sürerse desteğe başvur.
+
+Client integrity data is missing. Download the official client again.
+== Client bütünlük verisi eksik. Orijinal clienti yeniden indir.
+
+The protection module did not verify. Sign in again; contact support if it persists.
+== Koruma modülü doğrulanamadı. Yeniden giriş yap; sürerse desteğe başvur.
+
+Another login reached your session limit. Close the other session and sign in again.
+== Başka giriş oturum sınırını doldurdu. Diğer oturumu kapatıp yeniden giriş yap.
+
+An administrator ended your session. Sign in again or contact support.
+== Yönetici oturumunu sonlandırdı. Yeniden giriş yap veya desteğe başvur.
+
+This session does not match this device. Sign in again here.
+== Oturum bu cihazla eşleşmiyor. Bu cihazda yeniden giriş yap.
+
+Session expired. Check your connection and sign in again.
+== Oturum süresi doldu. Bağlantını kontrol edip yeniden giriş yap.
+
+Session ended. Sign in again.
+== Oturum sona erdi. Yeniden giriş yap.
+
+Account is restricted. Open a support ticket on Discord.
+== Hesap kısıtlandı. Discord üzerinden destek talebi aç.
+
+Login failed unexpectedly. Retry; share this code and the HTTP status with support.
+== Beklenmeyen giriş hatası. Tekrar dene; bu kodu ve HTTP durumunu desteğe ilet.
+
+Changes advertised identity on reconnect. Protocol stays compatible; detection is still possible.
+== Yeniden bağlanınca bildirilen kimlik değişir. Protokol uyumludur; tespit hâlâ mümkündür.
+
+Rotate on reconnect
+== Her bağlantıda değiştir
+
+Server identity profile: existing settings, DDNet, TClient, BestClient, or rotate on reconnect; not undetectability
+== Sunucu kimliği: mevcut ayarlar, DDNet, TClient, BestClient veya her bağlantıda değişim; tanınmama garantisi yok
+
+Rescue simulation paths (for developers)
+== Kurtarma simülasyon yolları (geliştiriciler için)
+
+Show only the selected rescue path
+== Yalnız seçilen kurtarma yolunu göster
+
+Samples real rescue plans for video capture. Adds drawing overhead; does not run extra simulations.
+== Video çekimi için gerçek kurtarma planlarını örnekler. Ek çizim yükü oluşturur; ek simülasyon çalıştırmaz.
+
+Visible paths
+== Görünen yol sayısı
+
+Recent calculation snapshots
+== Son hesaplama görüntüleri
+
+Animation: 0 instant, 1 reveal, 2 loop
+== Animasyon: 0 anlık, 1 ilerleyen, 2 döngü
+
+Playback speed
+== Oynatma hızı
+
+Visible duration
+== Görünür kalma süresi
+
+Mark predicted freeze and death endpoints
+== Tahmini freeze ve ölüm sonlarını işaretle
+
+Calculation ready: open this run's demo without closing the client.
+== Hesap hazır: clienti kapatmadan bu koşunun demosunu aç.
+
+No calculation yet: enable Avoid and perform a rescue.
+== Henüz hesap yok: Avoid'i açıp bir kurtarma gerçekleştir.
+
+Replay calculation in demo
+== Hesaplamayı demoda tekrar oynat
+
+Client files could not be verified. Reinstall the official client; contact support if it persists.
+== Client dosyaları doğrulanamadı. Resmi clienti yeniden yükle; sorun sürerse destekle iletişime geç.
+
+Models
+== Modeller
+
+New model
+== Yeni model
+
+All tasks here train the same model.
+== Buradaki tüm görevler aynı modeli eğitir.
+
+New task
+== Yeni görev
+
+Tasks
+== Görevler
+
+Training speed
+== Eğitim hızı
+
+Continue from best
+== En iyiden devam et
+
+Choose start on map
+== Haritada başlangıç seç
+
+Choose goal on map
+== Haritada hedef seç
+
+Click a tile. Right-click or Escape cancels.
+== Bir kareye tıkla. Sağ tık veya Escape iptal eder.
+
+Follow training tee
+== Eğitim karakterini takip et
+
+Seconds per attempt
+== Deneme süresi (saniye)
+
+Total clones
+== Toplam klon
+
+Advanced rewards
+== Gelişmiş ödüller
+
+Delete task
+== Görevi sil
+
+Goal reward
+== Hedef ödülü
+
+Death penalty
+== Ölüm cezası
+
+Freeze entry penalty
+== Freeze giriş cezası
+
+Start learning
+== Eğitimi başlat
+
+Camera follow off: keep playing with your own tee.
+== Kamera takibi kapalıyken kendi karakterinle oynayabilirsin.
+
+Automatically saved every 5 seconds
+== 5 saniyede bir otomatik kaydedilir
+
+Create a task, then choose its start and goal.
+== Görev oluştur, sonra başlangıç ve hedefini seç.
+
+Save failed — check disk access
+== Kayıt başarısız; disk erişimini kontrol et
+
+Task %d - %s
+== Görev %d - %s
+
+Updates: %d | %s
+== Güncelleme: %d | %s
+
+Best evaluation success: %.1f%%
+== En iyi değerlendirme başarısı: %.1f%%
+
+Latest evaluation success: %.1f%%
+== Son değerlendirme başarısı: %.1f%%
+
+Learning diagnostics
+== Öğrenme ölçümleri
+
+Last evaluation at update: %d
+== Son değerlendirmenin güncellemesi: %d
+
+Task evaluation: latest %.1f%% | best %.1f%%
+== Görev başarısı: son %.1f%% | en iyi %.1f%%
+
+Learning paused: invalid update. Restore best or reopen the model.
+== Geçersiz güncelleme nedeniyle durdu. En iyi kayda dön veya modeli yeniden aç.
+
+Session decisions: %llu | Applied batches: %d
+== Oturumdaki kararlar: %llu | Uygulanan öğrenme paketleri: %d
+
+KL stops: %d | Invalid updates: %d | Recoveries: %d
+== Değişim sınırı: %d | Geçersiz güncelleme: %d | Geri dönüş: %d
+
+Stop best preview
+== En iyi model gösterimini durdur
+
+Watch best at normal speed
+== En iyi modeli normal hızda izle
+
+Watching a fixed best snapshot. Training continues separately.
+== En iyi kaydın sabit kopyası gösteriliyor. Eğitim ayrıca devam ediyor.
+
+The training tee explores. Evaluation measures learned performance.
+== Eğitim karakteri keşif yapar. Değerlendirme, öğrenilen beceriyi ölçer.
+
+Attempt time: %.1f / %.1f seconds
+== Deneme süresi: %.1f / %.1f saniye
+
+Attempts: %d | Successes: %d | Reward: %.2f
+== Deneme: %d | Başarı: %d | Ödül: %.2f
+
+Evaluating
+== Değerlendiriliyor
+
+Updating weights
+== Ağırlıklar güncelleniyor
+
+Collecting experience
+== Deneyim toplanıyor
+
+Training
+== Eğitim sürüyor
+
+Paused
+== Duraklatıldı
+
+Maximum 16 loaded models
+== En fazla 16 model açık olabilir
+
+Maximum 64 tasks in workspace
+== En fazla 64 görev oluşturulabilir
+
+Cannot load model: invalid file or workspace full
+== Model açılamadı: kayıt geçersiz veya çalışma alanı dolu
+
+Choose valid points on this map; disable bridge; maximum 256 active clones
+== Bu haritada geçerli noktalar seç; bridge kapalı olmalı. En fazla 256 aktif klon.
+
+Close model
+== Modeli kapat
+
+Preparing paths around walls...
+== Duvarların çevresindeki geçişler hazırlanıyor...
+
+Choose how Avoid protects you.
+== Avoidin sizi nasıl koruyacağını seçin.
+
+Even I am not sure whether it protects you.
+== Koruyup korumadığından ben bile emin değilim.
+
+Very relaxed, but sometimes it roleplays being blind.
+== Çok rahat ancak bazen kör rolplayi yapabiliyor.
+
+The least interference for the protection it provides.
+== Gücüne kıyasla size en az müdahale eden mod.
+
+It may intervene in some situations, but provides the strongest protection.
+== Bazı konumlarda size müdahale etse de, en etkili korumayı sağlar.
+
+Protect me from my own hooks too
+== Beni hooklarımdan da koru
+
+Show the selected Avoid style's advanced settings
+== Seçili Avoid modunun gelişmiş ayarlarını gösterir.
+
+Legit Mode: release your hook only when delaying the release is no longer safe
+== Legit Mode: hooku bırakmayı geciktirmek artık güvenli değilse hooku keser.
+
+Avoid style: 0 Legit, 1 Boost, 2 Overdrive, 3 God
+== Avoid modu: 0 Legit, 1 Boost, 2 Overdrive, 3 God.
+
+Reset the selected Avoid mode
+== Seçili Avoid modunu sıfırla
+
+4.1 requires purchased Elite access. Use 4.1-free with earned Elite access.
+== 4.1 satın alınmış Elite erişimi gerektirir. Ücretsiz kazandığınız Elite erişimiyle 4.1-free kullanın.
+
+Share basic usage statistics
+== Temel kullanım istatistiklerini paylaş
+
+Responsible use
+== Sorumlu kullanım
+
+Null is a mathematics and simulation project. Some features automate gameplay and may give an advantage. Use them only where permitted; follow server rules and do not disrupt other players' experience.
+== Null, matematik ve simülasyon üzerine bir projedir. Bazı özellikler oyunu otomatikleştirir ve avantaj sağlayabilir. Yalnızca izin verilen yerlerde kullan; sunucu kurallarına uy ve diğer oyuncuların deneyimini bozma.
+
+I understand
+== Anladım
+
+Autonomous control. Left-click a destination or player. Right-click to mark or stop.
+== Otonom kontrol. Hedefe veya oyuncuya sol tıkla. İşaretlemek ya da durdurmak için sağ tıkla.
+
+Hands-off: attack
+== Hands-off: saldırı
+
+Hands-off: route unavailable
+== Hands-off: rota bulunamadı
+
+Left: move / attack   Right: mark / stop
+== Sol: git / saldır   Sağ: işaretle / dur
+
+Occasional idle glances
+== Boştayken ara sıra etrafa bak
+
+Show planned movement
+== Planlanan hareketi göster
+
+Click to travel. Drag left to select enemies; drag right to remove enemies or mark friends. Move the cursor to the edge to explore.
+== Gitmek için tıkla. Sol sürükleyerek düşman seç; sağ sürükleyerek düşmanları kaldır veya dost işaretle. Çevreyi görmek için imleci kenara taşı.
+
+Remove defeated enemies
+== Yenilen düşmanları listeden çıkar
+
+Show risk map
+== Risk haritasını göster
+
+Rescue selected friends with laser
+== Seçilen dostları lazerle kurtar
+
+Drag: select   Right: remove / friend   Edge: look around
+== Sürükle: seç   Sağ: kaldır / dost   Kenar: çevreye bak
+
+Leave risky positions after contact
+== Temas sonrası riskli konumdan uzaklaş
+
+Hands-off: safety repositioning
+== Hands-off: güvenli konuma geçiyor
+
+Adapt to unstable latency
+== Kararsız gecikmeye uyum sağla
+
+Adapt Hands-off safety to latency spikes and stale server updates
+== Hands-off güvenliğini ani gecikmelere ve eski sunucu verilerine göre uyarla
+
+Warm: player exposure / Purple: freeze
+== Sıcak: oyuncu riski / Mor: freeze
+
+Local estimate / refreshing samples
+== Yerel tahmin / örnekler yenileniyor
+
+Local estimate / not a safety guarantee
+== Yerel tahmin / güvenlik garantisi değildir
+
+Waiting for reliable server updates
+== Güvenilir sunucu verisi bekleniyor
+
+Latency buffer active
+== Ek gecikme payı etkin
+
+Travel to rescue friends
+== Dostları kurtarmaya git
+
+Enemies first
+== Önce düşmanlar
+
+Friends first
+== Önce dostlar
+
+Take over with WASD
+== WASD ile kontrolü devral
+
+Press WASD to stop autonomous control and take over immediately
+== WASD tuşlarından birine basınca otonom kontrolü kapat ve kontrolü hemen devral.
+
+Hands-off: rescuing friend
+== Hands-off: dost kurtarılıyor
+
+Travel to selected frozen friends and extract them with hook, hammer or laser
+== Seçilen donmuş dostlara git; hook, hammer veya lazer ile kurtar.
+
+Hands-off priority: 0 enemies first, 1 rescue friends first
+== Hands-off önceliği: 0 önce düşmanlar, 1 önce dostları kurtar.
+
+Temporarily leave a risky destination after player contact
+== Oyuncu teması sonrası seçilen riskli hedeften geçici olarak uzaklaş.
+
+Advanced physics combat
+== Gelişmiş fizik tabanlı savaş
+
+Fast precision parkour
+== Hızlı ve hassas parkur
+
+Swept freeze safety check
+== Hareket boyunca freeze güvenlik kontrolü
+
+Hands-off advanced combat: ballistic grenade knockback, physics hook lead, DDRace shotgun pulls, and joint-physics kill rollouts
+== Gelişmiş Hands-off savaşı: parabolik roket itişi, fizik hook nişanı, DDRace shotgun çekişi ve ortak fizik değerlendirmesi.
+
+Hands-off upgraded parkour: checkpoint beam search, corner/swing hooks, speed preservation, and pre-aim
+== Gelişmiş Hands-off parkuru: artırımlı beam arama, köşe/salınım hook'ları, hız koruması ve ön nişan.
+
+Fast exact swept-freeze contact checks in autonomous safety rollouts
+== Otonom güvenlik simülasyonlarında hareket boyunca hızlı ve kesin freeze temas kontrolü.
